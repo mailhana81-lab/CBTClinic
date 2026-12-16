@@ -856,7 +856,7 @@ button {
   height: auto;
   max-height: 100%;
   overflow: auto;
-  padding: 0.15rem 0 0.4rem;
+  padding: 1.35rem 0 0.4rem;
   font-size: clamp(0.86rem, min(2.7cqi, 6.15cqb), 1.2rem);
 }
 
