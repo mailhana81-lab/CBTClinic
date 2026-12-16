@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT - Monitoring</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@400;500;700&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="screen" id="entry-screen">
+      <h1 class="title">CBT - Monitoring</h1>
+
+      <div class="stage" id="stage" role="img" aria-label="천천히 회전하며 떠 있는 뇌 모형"></div>
+
+      <div class="dock">
+        <div class="stamp-slot">
+          <button type="button" class="stamp" id="stamp">DEC. 16. 26  16:35</button>
+          <form class="stamp-edit" id="stamp-edit" hidden>
+            <input type="date" id="stamp-date" aria-label="날짜" required>
+            <input type="time" id="stamp-time" aria-label="시간" required>
+          </form>
+        </div>
+
+        <form class="composer" id="composer">
+          <div
+            id="thought"
+            class="thought-field is-example"
+            contenteditable="true"
+            role="textbox"
+            aria-multiline="true"
+            spellcheck="false"
+          ><span>최근의 부정적인 생각을 기록하세요.</span><br><span class="thought-example">예: 교수님께 과제를 피드백 받았는데 반응이 안 좋으셨다. 교수님은 나에게 기대감이 없는게 분명해... 나는 재능이 없나 봐.</span></div>
+          <button type="submit" class="enter" aria-label="기록하기">←</button>
+        </form>
+      </div>
+
+    </main>
+
+    <main class="screen" id="select-screen" hidden>
+      <header class="select-head">
+        <button type="button" class="back-edit" id="back-to-edit">← 문장 수정하기</button>
+        <p class="select-prompt">당신에겐 어떤 인지 왜곡이 있을까요?</p>
+        <p class="select-hint">왜곡된 것 같은 생각을 드래그해보세요.</p>
+        <button type="button" class="fight" id="fight" hidden>뇌 원리 분석하기 →</button>
+      </header>
+      <div class="sentence-stage" id="sentence-stage">
+        <div class="sentences" id="sentences"></div>
+        <div class="marks" id="marks"></div>
+      </div>
+      <section class="villain-panel" id="villain-panel" aria-label="빌런 선택">
+        <div class="villain-tabs" role="tablist">
+          <button type="button" class="villain-tab is-active" data-category="극단 - 확대">극단 - 확대</button>
+          <button type="button" class="villain-tab" data-category="추측 - 편향">추측 - 편향</button>
+          <button type="button" class="villain-tab" data-category="감정 - 규칙">감정 - 규칙</button>
+        </div>
+        <div class="villain-cards" id="villain-cards"></div>
+      </section>
+    </main>
+
+    <main class="screen" id="analyze-screen" hidden>
+      <header class="select-head">
+        <button type="button" class="back-edit" id="back-to-select">← 왜곡 다시 선택하기</button>
+        <button type="button" class="fight" id="to-report">진단서 확인하기 →</button>
+      </header>
+      <div class="analyze-stage" id="analyze-stage"></div>
+      <div class="analyze-notes" id="analyze-notes"></div>
+      <svg class="analyze-lines" id="analyze-lines" aria-hidden="true"></svg>
+      <aside class="principle-hud" id="principle-hud" hidden>
+        <div class="principle-head">
+          <span class="analyze-pill is-active" id="principle-name"></span>
+          <p class="principle-title" id="principle-title"></p>
+        </div>
+        <p class="principle-body" id="principle-body"></p>
+      </aside>
+    </main>
+
+    <main class="screen" id="report-screen" hidden>
+      <header class="select-head">
+        <button type="button" class="back-edit" id="back-to-analyze">← 뇌 원리로 돌아가기</button>
+        <button type="button" class="back-edit log-open" id="data-log">데이터 로그 보기</button>
+      </header>
+      <div class="print-bay" id="print-bay">
+        <div class="paper-anchor" id="paper-anchor">
+          <div class="paper-flip" id="paper-flip">
+            <div class="paper-face paper-front" aria-hidden="true">
+              <span class="paper-lip"></span>
+              <span class="paper-curve"></span>
+            </div>
+            <div class="paper-face paper-back">
+              <div class="report-doc" id="report-doc"></div>
+            </div>
+          </div>
+        </div>
+        <img class="printer-body" src="./assets/프린터.png" alt="레트로 감열 프린터">
+      </div>
+    </main>
+
+    <main class="screen" id="log-screen" hidden>
+      <header class="select-head">
+        <button type="button" class="back-edit" id="back-to-report">← 진단서로 돌아가기</button>
+      </header>
+      <div class="log-sheet" id="log-sheet"></div>
+    </main>
+
+    <div class="crt-scanlines" aria-hidden="true"></div>
+    <div class="crt-vignette" aria-hidden="true"></div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

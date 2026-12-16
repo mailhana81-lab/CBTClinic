@@ -1,0 +1,5311 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T02:46:22.731684+00:00",
+  "source": {
+    "blendPath": "/Users/kimhana/Downloads/brain_atlas.blend",
+    "sourceWasNotOverwritten": true
+  },
+  "artifacts": {
+    "blend": "brain_atlas_threejs.blend",
+    "glb": "brain_atlas_threejs.glb",
+    "guide": "brain_atlas_threejs_guide.md"
+  },
+  "summary": {
+    "regionCount": 89,
+    "anatomicalGroupCount": 10,
+    "materialCountInBlend": 89,
+    "glbMeshCount": 89,
+    "glbMaterialCount": 89
+  },
+  "controls": [
+    "visibility",
+    "color",
+    "opacity",
+    "emissive",
+    "effects"
+  ],
+  "groups": {
+    "Limbic / Deep": [
+      "amygdala-fj1753",
+      "amygdala-fj1829",
+      "cingulate-gyrus-fj1739",
+      "cingulate-gyrus-fj1740",
+      "corpus-callosum-fj1742",
+      "fornix-fj1756",
+      "fornix-fj1804",
+      "fornix-commissure-fj1741",
+      "hippocampus-fj1759",
+      "hippocampus-fj1807",
+      "hypothalamus-fj1760",
+      "hypothalamus-fj1808",
+      "insula-fj1748",
+      "insula-fj1749",
+      "mammillary-body-fj1768",
+      "mammillary-body-fj1815",
+      "thalamus-fj1782",
+      "thalamus-fj1827"
+    ],
+    "Parietal Lobe": [
+      "angular-gyrus-fj1732",
+      "angular-gyrus-fj1733",
+      "postcentral-gyrus-somatosensory-fj1797",
+      "postcentral-gyrus-somatosensory-fj1798",
+      "superior-parietal-lobule-fj1835",
+      "superior-parietal-lobule-fj1836",
+      "supramarginal-gyrus-fj1841",
+      "supramarginal-gyrus-fj1842"
+    ],
+    "White Matter Tracts": [
+      "anterior-commissure-fj1734",
+      "cerebral-white-matter-fj1758",
+      "cerebral-white-matter-fj1806",
+      "internal-capsule-fj1750",
+      "internal-capsule-fj1751",
+      "posterior-commissure-fj1799",
+      "stria-medullaris-fj1777",
+      "stria-medullaris-fj1824"
+    ],
+    "Basal Ganglia": [
+      "caudate-nucleus-fj1754",
+      "caudate-nucleus-fj1802",
+      "globus-pallidus-fj1757",
+      "globus-pallidus-fj1805",
+      "putamen-fj1776",
+      "putamen-fj1823"
+    ],
+    "Brainstem + Cerebellum": [
+      "cerebellum-fj1781",
+      "cerebellum-fj1830",
+      "cerebral-peduncle-fj1774",
+      "cerebral-peduncle-fj1821",
+      "inferior-colliculus-fj1762",
+      "inferior-colliculus-fj1810",
+      "medulla-oblongata-fj1769",
+      "medulla-oblongata-fj1831",
+      "midbrain-fj1770",
+      "midbrain-fj1817",
+      "pineal-gland-fj1795",
+      "pons-fj1775",
+      "pons-fj1822",
+      "superior-colliculus-fj1779",
+      "superior-colliculus-fj1826"
+    ],
+    "Ventricles": [
+      "choroid-plexus-fj1755",
+      "choroid-plexus-fj1803",
+      "fourth-ventricle-fj1731",
+      "lateral-ventricle-fj1767",
+      "lateral-ventricle-fj1814",
+      "third-ventricle-fj1730"
+    ],
+    "Temporal Lobe": [
+      "fusiform-gyrus-fj1783",
+      "fusiform-gyrus-fj1784",
+      "inferior-temporal-gyrus-fj1746",
+      "inferior-temporal-gyrus-fj1747",
+      "middle-temporal-gyrus-fj1789",
+      "middle-temporal-gyrus-fj1790",
+      "parahippocampal-gyrus-fj1785",
+      "parahippocampal-gyrus-fj1786",
+      "superior-temporal-gyrus-fj1837",
+      "superior-temporal-gyrus-fj1838",
+      "superior-temporal-gyrus-fj1839",
+      "superior-temporal-gyrus-fj1840"
+    ],
+    "Frontal Lobe": [
+      "inferior-frontal-gyrus-fj1744",
+      "inferior-frontal-gyrus-fj1745",
+      "middle-frontal-gyrus-fj1787",
+      "middle-frontal-gyrus-fj1788",
+      "orbital-gyrus-fj1793",
+      "orbital-gyrus-fj1794",
+      "precentral-gyrus-motor-cortex-fj1800",
+      "precentral-gyrus-motor-cortex-fj1801",
+      "superior-frontal-gyrus-fj1833",
+      "superior-frontal-gyrus-fj1834"
+    ],
+    "Occipital Lobe": [
+      "occipital-lobe-fj1791",
+      "occipital-lobe-fj1792"
+    ],
+    "Visual Pathway": [
+      "optic-chiasm-fj1771",
+      "optic-chiasm-fj1818",
+      "optic-tract-fj1773",
+      "optic-tract-fj1820"
+    ]
+  },
+  "regions": [
+    {
+      "index": 0,
+      "id": "amygdala-fj1753",
+      "objectName": "Amygdala (FJ1753)",
+      "displayName": "Amygdala (FJ1753)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_amygdala_FJ1753"
+      ],
+      "geometry": {
+        "vertices": 202,
+        "polygons": 382,
+        "triangles": 382
+      },
+      "transform": {
+        "location": [
+          25.494939804,
+          -23.155288696,
+          73.890014648
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          25.494939804,
+          0.0,
+          1.0,
+          0.0,
+          -23.155288696,
+          0.0,
+          0.0,
+          1.0,
+          73.890014648,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 1,
+      "id": "amygdala-fj1829",
+      "objectName": "Amygdala (FJ1829)",
+      "displayName": "Amygdala (FJ1829)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_amygdala_FJ1829"
+      ],
+      "geometry": {
+        "vertices": 202,
+        "polygons": 384,
+        "triangles": 384
+      },
+      "transform": {
+        "location": [
+          -25.426710129,
+          -23.05783844,
+          73.810058594
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -25.426710129,
+          0.0,
+          1.0,
+          0.0,
+          -23.05783844,
+          0.0,
+          0.0,
+          1.0,
+          73.810058594,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 2,
+      "id": "angular-gyrus-fj1732",
+      "objectName": "Angular Gyrus (FJ1732)",
+      "displayName": "Angular Gyrus (FJ1732)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_angular_gyrus_FJ1732"
+      ],
+      "geometry": {
+        "vertices": 2048,
+        "polygons": 3588,
+        "triangles": 3588
+      },
+      "transform": {
+        "location": [
+          43.969841003,
+          53.50919342,
+          106.475097656
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          43.969841003,
+          0.0,
+          1.0,
+          0.0,
+          53.50919342,
+          0.0,
+          0.0,
+          1.0,
+          106.475097656,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 3,
+      "id": "angular-gyrus-fj1733",
+      "objectName": "Angular Gyrus (FJ1733)",
+      "displayName": "Angular Gyrus (FJ1733)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_angular_gyrus_FJ1733"
+      ],
+      "geometry": {
+        "vertices": 2084,
+        "polygons": 3554,
+        "triangles": 3554
+      },
+      "transform": {
+        "location": [
+          -43.885158539,
+          53.469017029,
+          106.584960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -43.885158539,
+          0.0,
+          1.0,
+          0.0,
+          53.469017029,
+          0.0,
+          0.0,
+          1.0,
+          106.584960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 4,
+      "id": "anterior-commissure-fj1734",
+      "objectName": "Anterior Commissure (FJ1734)",
+      "displayName": "Anterior Commissure (FJ1734)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_anterior_commissure_FJ1734"
+      ],
+      "geometry": {
+        "vertices": 428,
+        "polygons": 812,
+        "triangles": 812
+      },
+      "transform": {
+        "location": [
+          0.029141843,
+          -28.022537231,
+          88.419921875
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          0.029141843,
+          0.0,
+          1.0,
+          0.0,
+          -28.022537231,
+          0.0,
+          0.0,
+          1.0,
+          88.419921875,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 5,
+      "id": "caudate-nucleus-fj1754",
+      "objectName": "Caudate Nucleus (FJ1754)",
+      "displayName": "Caudate Nucleus (FJ1754)",
+      "anatomicalGroup": "Basal Ganglia",
+      "collections": [
+        "Basal Ganglia"
+      ],
+      "materials": [
+        "mat_caudate_nucleus_FJ1754"
+      ],
+      "geometry": {
+        "vertices": 1334,
+        "polygons": 2544,
+        "triangles": 2544
+      },
+      "transform": {
+        "location": [
+          18.472194672,
+          -16.884338379,
+          94.290039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          18.472194672,
+          0.0,
+          1.0,
+          0.0,
+          -16.884338379,
+          0.0,
+          0.0,
+          1.0,
+          94.290039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 6,
+      "id": "caudate-nucleus-fj1802",
+      "objectName": "Caudate Nucleus (FJ1802)",
+      "displayName": "Caudate Nucleus (FJ1802)",
+      "anatomicalGroup": "Basal Ganglia",
+      "collections": [
+        "Basal Ganglia"
+      ],
+      "materials": [
+        "mat_caudate_nucleus_FJ1802"
+      ],
+      "geometry": {
+        "vertices": 1334,
+        "polygons": 2570,
+        "triangles": 2570
+      },
+      "transform": {
+        "location": [
+          -18.427019119,
+          -16.886535645,
+          94.310058594
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -18.427019119,
+          0.0,
+          1.0,
+          0.0,
+          -16.886535645,
+          0.0,
+          0.0,
+          1.0,
+          94.310058594,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 7,
+      "id": "cerebellum-fj1781",
+      "objectName": "Cerebellum (FJ1781)",
+      "displayName": "Cerebellum (FJ1781)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_cerebellum_FJ1781"
+      ],
+      "geometry": {
+        "vertices": 12098,
+        "polygons": 23818,
+        "triangles": 23818
+      },
+      "transform": {
+        "location": [
+          26.658849716,
+          34.954055786,
+          49.385009766
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          26.658849716,
+          0.0,
+          1.0,
+          0.0,
+          34.954055786,
+          0.0,
+          0.0,
+          1.0,
+          49.385009766,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 8,
+      "id": "cerebellum-fj1830",
+      "objectName": "Cerebellum (FJ1830)",
+      "displayName": "Cerebellum (FJ1830)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_cerebellum_FJ1830"
+      ],
+      "geometry": {
+        "vertices": 12226,
+        "polygons": 23882,
+        "triangles": 23882
+      },
+      "transform": {
+        "location": [
+          -26.612005234,
+          34.94260788,
+          49.369995117
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -26.612005234,
+          0.0,
+          1.0,
+          0.0,
+          34.94260788,
+          0.0,
+          0.0,
+          1.0,
+          49.369995117,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 9,
+      "id": "cerebral-peduncle-fj1774",
+      "objectName": "Cerebral Peduncle (FJ1774)",
+      "displayName": "Cerebral Peduncle (FJ1774)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_cerebral_peduncle_FJ1774"
+      ],
+      "geometry": {
+        "vertices": 3375,
+        "polygons": 5364,
+        "triangles": 5364
+      },
+      "transform": {
+        "location": [
+          11.59943676,
+          -12.526893616,
+          72.915039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          11.59943676,
+          0.0,
+          1.0,
+          0.0,
+          -12.526893616,
+          0.0,
+          0.0,
+          1.0,
+          72.915039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 10,
+      "id": "cerebral-peduncle-fj1821",
+      "objectName": "Cerebral Peduncle (FJ1821)",
+      "displayName": "Cerebral Peduncle (FJ1821)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_cerebral_peduncle_FJ1821"
+      ],
+      "geometry": {
+        "vertices": 3514,
+        "polygons": 5374,
+        "triangles": 5374
+      },
+      "transform": {
+        "location": [
+          -11.566067696,
+          -12.517288208,
+          72.91003418
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -11.566067696,
+          0.0,
+          1.0,
+          0.0,
+          -12.517288208,
+          0.0,
+          0.0,
+          1.0,
+          72.91003418,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 11,
+      "id": "cerebral-white-matter-fj1758",
+      "objectName": "Cerebral White Matter (FJ1758)",
+      "displayName": "Cerebral White Matter (FJ1758)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_cerebral_white_matter_FJ1758"
+      ],
+      "geometry": {
+        "vertices": 15286,
+        "polygons": 25542,
+        "triangles": 25542
+      },
+      "transform": {
+        "location": [
+          33.391418457,
+          -5.605171204,
+          107.925048828
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          33.391418457,
+          0.0,
+          1.0,
+          0.0,
+          -5.605171204,
+          0.0,
+          0.0,
+          1.0,
+          107.925048828,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 12,
+      "id": "cerebral-white-matter-fj1806",
+      "objectName": "Cerebral White Matter (FJ1806)",
+      "displayName": "Cerebral White Matter (FJ1806)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_cerebral_white_matter_FJ1806"
+      ],
+      "geometry": {
+        "vertices": 15757,
+        "polygons": 26512,
+        "triangles": 26512
+      },
+      "transform": {
+        "location": [
+          -33.444606781,
+          -5.690513611,
+          107.959960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -33.444606781,
+          0.0,
+          1.0,
+          0.0,
+          -5.690513611,
+          0.0,
+          0.0,
+          1.0,
+          107.959960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 13,
+      "id": "choroid-plexus-fj1755",
+      "objectName": "Choroid Plexus (FJ1755)",
+      "displayName": "Choroid Plexus (FJ1755)",
+      "anatomicalGroup": "Ventricles",
+      "collections": [
+        "Ventricles"
+      ],
+      "materials": [
+        "mat_choroid_plexus_FJ1755"
+      ],
+      "geometry": {
+        "vertices": 2913,
+        "polygons": 4930,
+        "triangles": 4930
+      },
+      "transform": {
+        "location": [
+          18.713459015,
+          -2.724639893,
+          87.340087891
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          18.713459015,
+          0.0,
+          1.0,
+          0.0,
+          -2.724639893,
+          0.0,
+          0.0,
+          1.0,
+          87.340087891,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 14,
+      "id": "choroid-plexus-fj1803",
+      "objectName": "Choroid Plexus (FJ1803)",
+      "displayName": "Choroid Plexus (FJ1803)",
+      "anatomicalGroup": "Ventricles",
+      "collections": [
+        "Ventricles"
+      ],
+      "materials": [
+        "mat_choroid_plexus_FJ1803"
+      ],
+      "geometry": {
+        "vertices": 3014,
+        "polygons": 4942,
+        "triangles": 4942
+      },
+      "transform": {
+        "location": [
+          -18.638267517,
+          -2.711341858,
+          87.330078125
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -18.638267517,
+          0.0,
+          1.0,
+          0.0,
+          -2.711341858,
+          0.0,
+          0.0,
+          1.0,
+          87.330078125,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 15,
+      "id": "cingulate-gyrus-fj1739",
+      "objectName": "Cingulate Gyrus (FJ1739)",
+      "displayName": "Cingulate Gyrus (FJ1739)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_cingulate_gyrus_FJ1739"
+      ],
+      "geometry": {
+        "vertices": 1365,
+        "polygons": 2416,
+        "triangles": 2416
+      },
+      "transform": {
+        "location": [
+          14.86400795,
+          -11.134742737,
+          99.405029297
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          14.86400795,
+          0.0,
+          1.0,
+          0.0,
+          -11.134742737,
+          0.0,
+          0.0,
+          1.0,
+          99.405029297,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 16,
+      "id": "cingulate-gyrus-fj1740",
+      "objectName": "Cingulate Gyrus (FJ1740)",
+      "displayName": "Cingulate Gyrus (FJ1740)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_cingulate_gyrus_FJ1740"
+      ],
+      "geometry": {
+        "vertices": 1330,
+        "polygons": 2346,
+        "triangles": 2346
+      },
+      "transform": {
+        "location": [
+          -14.855177879,
+          -11.202537537,
+          99.415039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -14.855177879,
+          0.0,
+          1.0,
+          0.0,
+          -11.202537537,
+          0.0,
+          0.0,
+          1.0,
+          99.415039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 17,
+      "id": "corpus-callosum-fj1742",
+      "objectName": "Corpus Callosum (FJ1742)",
+      "displayName": "Corpus Callosum (FJ1742)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_corpus_callosum_FJ1742"
+      ],
+      "geometry": {
+        "vertices": 16716,
+        "polygons": 30232,
+        "triangles": 30232
+      },
+      "transform": {
+        "location": [
+          0.019691408,
+          -9.979736328,
+          99.334960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          0.019691408,
+          0.0,
+          1.0,
+          0.0,
+          -9.979736328,
+          0.0,
+          0.0,
+          1.0,
+          99.334960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 18,
+      "id": "fornix-fj1756",
+      "objectName": "Fornix (FJ1756)",
+      "displayName": "Fornix (FJ1756)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_fornix_FJ1756"
+      ],
+      "geometry": {
+        "vertices": 3385,
+        "polygons": 6764,
+        "triangles": 6764
+      },
+      "transform": {
+        "location": [
+          15.75603199,
+          -5.239891052,
+          86.850097656
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          15.75603199,
+          0.0,
+          1.0,
+          0.0,
+          -5.239891052,
+          0.0,
+          0.0,
+          1.0,
+          86.850097656,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 19,
+      "id": "fornix-fj1804",
+      "objectName": "Fornix (FJ1804)",
+      "displayName": "Fornix (FJ1804)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_fornix_FJ1804"
+      ],
+      "geometry": {
+        "vertices": 3376,
+        "polygons": 6748,
+        "triangles": 6748
+      },
+      "transform": {
+        "location": [
+          -15.712729454,
+          -5.240440369,
+          86.844970703
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -15.712729454,
+          0.0,
+          1.0,
+          0.0,
+          -5.240440369,
+          0.0,
+          0.0,
+          1.0,
+          86.844970703,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 20,
+      "id": "fornix-commissure-fj1741",
+      "objectName": "Fornix Commissure (FJ1741)",
+      "displayName": "Fornix Commissure (FJ1741)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_fornix_commissure_FJ1741"
+      ],
+      "geometry": {
+        "vertices": 5400,
+        "polygons": 10632,
+        "triangles": 10632
+      },
+      "transform": {
+        "location": [
+          0.018491685,
+          2.740959167,
+          92.224975586
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          0.018491685,
+          0.0,
+          1.0,
+          0.0,
+          2.740959167,
+          0.0,
+          0.0,
+          1.0,
+          92.224975586,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 21,
+      "id": "fourth-ventricle-fj1731",
+      "objectName": "Fourth Ventricle (FJ1731)",
+      "displayName": "Fourth Ventricle (FJ1731)",
+      "anatomicalGroup": "Ventricles",
+      "collections": [
+        "Ventricles"
+      ],
+      "materials": [
+        "mat_fourth_ventricle_FJ1731"
+      ],
+      "geometry": {
+        "vertices": 3567,
+        "polygons": 6940,
+        "triangles": 6940
+      },
+      "transform": {
+        "location": [
+          0.023642004,
+          12.21830368,
+          45.474975586
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          0.023642004,
+          0.0,
+          1.0,
+          0.0,
+          12.21830368,
+          0.0,
+          0.0,
+          1.0,
+          45.474975586,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 22,
+      "id": "fusiform-gyrus-fj1783",
+      "objectName": "Fusiform Gyrus (FJ1783)",
+      "displayName": "Fusiform Gyrus (FJ1783)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_fusiform_gyrus_FJ1783"
+      ],
+      "geometry": {
+        "vertices": 869,
+        "polygons": 1550,
+        "triangles": 1550
+      },
+      "transform": {
+        "location": [
+          27.03799057,
+          -4.879386902,
+          64.494995117
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          27.03799057,
+          0.0,
+          1.0,
+          0.0,
+          -4.879386902,
+          0.0,
+          0.0,
+          1.0,
+          64.494995117,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 23,
+      "id": "fusiform-gyrus-fj1784",
+      "objectName": "Fusiform Gyrus (FJ1784)",
+      "displayName": "Fusiform Gyrus (FJ1784)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_fusiform_gyrus_FJ1784"
+      ],
+      "geometry": {
+        "vertices": 909,
+        "polygons": 1626,
+        "triangles": 1626
+      },
+      "transform": {
+        "location": [
+          -26.951210022,
+          -4.827140808,
+          64.439941406
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -26.951210022,
+          0.0,
+          1.0,
+          0.0,
+          -4.827140808,
+          0.0,
+          0.0,
+          1.0,
+          64.439941406,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 24,
+      "id": "globus-pallidus-fj1757",
+      "objectName": "Globus Pallidus (FJ1757)",
+      "displayName": "Globus Pallidus (FJ1757)",
+      "anatomicalGroup": "Basal Ganglia",
+      "collections": [
+        "Basal Ganglia"
+      ],
+      "materials": [
+        "mat_globus_pallidus_FJ1757"
+      ],
+      "geometry": {
+        "vertices": 3542,
+        "polygons": 7080,
+        "triangles": 7080
+      },
+      "transform": {
+        "location": [
+          21.330541611,
+          -19.597434998,
+          90.459960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          21.330541611,
+          0.0,
+          1.0,
+          0.0,
+          -19.597434998,
+          0.0,
+          0.0,
+          1.0,
+          90.459960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 25,
+      "id": "globus-pallidus-fj1805",
+      "objectName": "Globus Pallidus (FJ1805)",
+      "displayName": "Globus Pallidus (FJ1805)",
+      "anatomicalGroup": "Basal Ganglia",
+      "collections": [
+        "Basal Ganglia"
+      ],
+      "materials": [
+        "mat_globus_pallidus_FJ1805"
+      ],
+      "geometry": {
+        "vertices": 2674,
+        "polygons": 5344,
+        "triangles": 5344
+      },
+      "transform": {
+        "location": [
+          -21.28260994,
+          -19.595436096,
+          90.459960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -21.28260994,
+          0.0,
+          1.0,
+          0.0,
+          -19.595436096,
+          0.0,
+          0.0,
+          1.0,
+          90.459960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 26,
+      "id": "hippocampus-fj1759",
+      "objectName": "Hippocampus (FJ1759)",
+      "displayName": "Hippocampus (FJ1759)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_hippocampus_FJ1759"
+      ],
+      "geometry": {
+        "vertices": 492,
+        "polygons": 980,
+        "triangles": 980
+      },
+      "transform": {
+        "location": [
+          27.297189713,
+          -5.627586365,
+          75.744995117
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          27.297189713,
+          0.0,
+          1.0,
+          0.0,
+          -5.627586365,
+          0.0,
+          0.0,
+          1.0,
+          75.744995117,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 27,
+      "id": "hippocampus-fj1807",
+      "objectName": "Hippocampus (FJ1807)",
+      "displayName": "Hippocampus (FJ1807)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_hippocampus_FJ1807"
+      ],
+      "geometry": {
+        "vertices": 515,
+        "polygons": 1020,
+        "triangles": 1020
+      },
+      "transform": {
+        "location": [
+          -27.22936058,
+          -5.680686951,
+          75.755004883
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -27.22936058,
+          0.0,
+          1.0,
+          0.0,
+          -5.680686951,
+          0.0,
+          0.0,
+          1.0,
+          75.755004883,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 28,
+      "id": "hypothalamus-fj1760",
+      "objectName": "Hypothalamus (FJ1760)",
+      "displayName": "Hypothalamus (FJ1760)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_hypothalamus_FJ1760"
+      ],
+      "geometry": {
+        "vertices": 1183,
+        "polygons": 2050,
+        "triangles": 2050
+      },
+      "transform": {
+        "location": [
+          3.830568314,
+          -25.943389893,
+          77.665039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          3.830568314,
+          0.0,
+          1.0,
+          0.0,
+          -25.943389893,
+          0.0,
+          0.0,
+          1.0,
+          77.665039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 29,
+      "id": "hypothalamus-fj1808",
+      "objectName": "Hypothalamus (FJ1808)",
+      "displayName": "Hypothalamus (FJ1808)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_hypothalamus_FJ1808"
+      ],
+      "geometry": {
+        "vertices": 1191,
+        "polygons": 2028,
+        "triangles": 2028
+      },
+      "transform": {
+        "location": [
+          -3.781056404,
+          -25.941642761,
+          77.665039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -3.781056404,
+          0.0,
+          1.0,
+          0.0,
+          -25.941642761,
+          0.0,
+          0.0,
+          1.0,
+          77.665039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 30,
+      "id": "inferior-colliculus-fj1762",
+      "objectName": "Inferior Colliculus (FJ1762)",
+      "displayName": "Inferior Colliculus (FJ1762)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_inferior_colliculus_FJ1762"
+      ],
+      "geometry": {
+        "vertices": 81,
+        "polygons": 156,
+        "triangles": 156
+      },
+      "transform": {
+        "location": [
+          4.200505257,
+          3.882759094,
+          68.129882812
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          4.200505257,
+          0.0,
+          1.0,
+          0.0,
+          3.882759094,
+          0.0,
+          0.0,
+          1.0,
+          68.129882812,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 31,
+      "id": "inferior-colliculus-fj1810",
+      "objectName": "Inferior Colliculus (FJ1810)",
+      "displayName": "Inferior Colliculus (FJ1810)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_inferior_colliculus_FJ1810"
+      ],
+      "geometry": {
+        "vertices": 104,
+        "polygons": 204,
+        "triangles": 204
+      },
+      "transform": {
+        "location": [
+          -4.139662266,
+          3.82660675,
+          68.195068359
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -4.139662266,
+          0.0,
+          1.0,
+          0.0,
+          3.82660675,
+          0.0,
+          0.0,
+          1.0,
+          68.195068359,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 32,
+      "id": "inferior-frontal-gyrus-fj1744",
+      "objectName": "Inferior Frontal Gyrus (FJ1744)",
+      "displayName": "Inferior Frontal Gyrus (FJ1744)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_inferior_frontal_gyrus_FJ1744"
+      ],
+      "geometry": {
+        "vertices": 1927,
+        "polygons": 3290,
+        "triangles": 3290
+      },
+      "transform": {
+        "location": [
+          44.107341766,
+          -46.038276672,
+          112.484985352
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          44.107341766,
+          0.0,
+          1.0,
+          0.0,
+          -46.038276672,
+          0.0,
+          0.0,
+          1.0,
+          112.484985352,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 33,
+      "id": "inferior-frontal-gyrus-fj1745",
+      "objectName": "Inferior Frontal Gyrus (FJ1745)",
+      "displayName": "Inferior Frontal Gyrus (FJ1745)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_inferior_frontal_gyrus_FJ1745"
+      ],
+      "geometry": {
+        "vertices": 1928,
+        "polygons": 3292,
+        "triangles": 3292
+      },
+      "transform": {
+        "location": [
+          -44.056808472,
+          -46.16342926,
+          112.270019531
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -44.056808472,
+          0.0,
+          1.0,
+          0.0,
+          -46.16342926,
+          0.0,
+          0.0,
+          1.0,
+          112.270019531,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 34,
+      "id": "inferior-temporal-gyrus-fj1746",
+      "objectName": "Inferior Temporal Gyrus (FJ1746)",
+      "displayName": "Inferior Temporal Gyrus (FJ1746)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_inferior_temporal_gyrus_FJ1746"
+      ],
+      "geometry": {
+        "vertices": 1573,
+        "polygons": 2732,
+        "triangles": 2732
+      },
+      "transform": {
+        "location": [
+          39.50094223,
+          0.932312012,
+          63.669921875
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          39.50094223,
+          0.0,
+          1.0,
+          0.0,
+          0.932312012,
+          0.0,
+          0.0,
+          1.0,
+          63.669921875,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 35,
+      "id": "inferior-temporal-gyrus-fj1747",
+      "objectName": "Inferior Temporal Gyrus (FJ1747)",
+      "displayName": "Inferior Temporal Gyrus (FJ1747)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_inferior_temporal_gyrus_FJ1747"
+      ],
+      "geometry": {
+        "vertices": 1610,
+        "polygons": 2768,
+        "triangles": 2768
+      },
+      "transform": {
+        "location": [
+          -38.965557098,
+          0.797210693,
+          63.685058594
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -38.965557098,
+          0.0,
+          1.0,
+          0.0,
+          0.797210693,
+          0.0,
+          0.0,
+          1.0,
+          63.685058594,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 36,
+      "id": "insula-fj1748",
+      "objectName": "Insula (FJ1748)",
+      "displayName": "Insula (FJ1748)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_insula_FJ1748"
+      ],
+      "geometry": {
+        "vertices": 1250,
+        "polygons": 2448,
+        "triangles": 2448
+      },
+      "transform": {
+        "location": [
+          35.32554245,
+          -21.191390991,
+          98.314941406
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          35.32554245,
+          0.0,
+          1.0,
+          0.0,
+          -21.191390991,
+          0.0,
+          0.0,
+          1.0,
+          98.314941406,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 37,
+      "id": "insula-fj1749",
+      "objectName": "Insula (FJ1749)",
+      "displayName": "Insula (FJ1749)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_insula_FJ1749"
+      ],
+      "geometry": {
+        "vertices": 1261,
+        "polygons": 2448,
+        "triangles": 2448
+      },
+      "transform": {
+        "location": [
+          -35.289360046,
+          -21.284233093,
+          98.320068359
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -35.289360046,
+          0.0,
+          1.0,
+          0.0,
+          -21.284233093,
+          0.0,
+          0.0,
+          1.0,
+          98.320068359,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 38,
+      "id": "internal-capsule-fj1750",
+      "objectName": "Internal Capsule (FJ1750)",
+      "displayName": "Internal Capsule (FJ1750)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_internal_capsule_FJ1750"
+      ],
+      "geometry": {
+        "vertices": 5375,
+        "polygons": 10740,
+        "triangles": 10740
+      },
+      "transform": {
+        "location": [
+          18.943479538,
+          -16.330543518,
+          95.984985352
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          18.943479538,
+          0.0,
+          1.0,
+          0.0,
+          -16.330543518,
+          0.0,
+          0.0,
+          1.0,
+          95.984985352,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 39,
+      "id": "internal-capsule-fj1751",
+      "objectName": "Internal Capsule (FJ1751)",
+      "displayName": "Internal Capsule (FJ1751)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_internal_capsule_FJ1751"
+      ],
+      "geometry": {
+        "vertices": 5376,
+        "polygons": 10742,
+        "triangles": 10742
+      },
+      "transform": {
+        "location": [
+          -18.906497955,
+          -16.332687378,
+          95.979980469
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -18.906497955,
+          0.0,
+          1.0,
+          0.0,
+          -16.332687378,
+          0.0,
+          0.0,
+          1.0,
+          95.979980469,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 40,
+      "id": "lateral-ventricle-fj1767",
+      "objectName": "Lateral Ventricle (FJ1767)",
+      "displayName": "Lateral Ventricle (FJ1767)",
+      "anatomicalGroup": "Ventricles",
+      "collections": [
+        "Ventricles"
+      ],
+      "materials": [
+        "mat_lateral_ventricle_FJ1767"
+      ],
+      "geometry": {
+        "vertices": 8986,
+        "polygons": 17968,
+        "triangles": 17968
+      },
+      "transform": {
+        "location": [
+          19.503238678,
+          2.990257263,
+          90.324951172
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          19.503238678,
+          0.0,
+          1.0,
+          0.0,
+          2.990257263,
+          0.0,
+          0.0,
+          1.0,
+          90.324951172,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 41,
+      "id": "lateral-ventricle-fj1814",
+      "objectName": "Lateral Ventricle (FJ1814)",
+      "displayName": "Lateral Ventricle (FJ1814)",
+      "anatomicalGroup": "Ventricles",
+      "collections": [
+        "Ventricles"
+      ],
+      "materials": [
+        "mat_lateral_ventricle_FJ1814"
+      ],
+      "geometry": {
+        "vertices": 9011,
+        "polygons": 18016,
+        "triangles": 18016
+      },
+      "transform": {
+        "location": [
+          -19.450483322,
+          2.991355896,
+          90.324951172
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -19.450483322,
+          0.0,
+          1.0,
+          0.0,
+          2.991355896,
+          0.0,
+          0.0,
+          1.0,
+          90.324951172,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 42,
+      "id": "mammillary-body-fj1768",
+      "objectName": "Mammillary Body (FJ1768)",
+      "displayName": "Mammillary Body (FJ1768)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_mammillary_body_FJ1768"
+      ],
+      "geometry": {
+        "vertices": 104,
+        "polygons": 204,
+        "triangles": 204
+      },
+      "transform": {
+        "location": [
+          2.123044014,
+          -18.679588318,
+          76.349975586
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          2.123044014,
+          0.0,
+          1.0,
+          0.0,
+          -18.679588318,
+          0.0,
+          0.0,
+          1.0,
+          76.349975586,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 43,
+      "id": "mammillary-body-fj1815",
+      "objectName": "Mammillary Body (FJ1815)",
+      "displayName": "Mammillary Body (FJ1815)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_mammillary_body_FJ1815"
+      ],
+      "geometry": {
+        "vertices": 112,
+        "polygons": 220,
+        "triangles": 220
+      },
+      "transform": {
+        "location": [
+          -2.075114965,
+          -18.699890137,
+          76.329956055
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -2.075114965,
+          0.0,
+          1.0,
+          0.0,
+          -18.699890137,
+          0.0,
+          0.0,
+          1.0,
+          76.329956055,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 44,
+      "id": "medulla-oblongata-fj1769",
+      "objectName": "Medulla Oblongata (FJ1769)",
+      "displayName": "Medulla Oblongata (FJ1769)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_medulla_oblongata_FJ1769"
+      ],
+      "geometry": {
+        "vertices": 3196,
+        "polygons": 6036,
+        "triangles": 6036
+      },
+      "transform": {
+        "location": [
+          6.707302094,
+          7.42540741,
+          20.640014648
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          6.707302094,
+          0.0,
+          1.0,
+          0.0,
+          7.42540741,
+          0.0,
+          0.0,
+          1.0,
+          20.640014648,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 45,
+      "id": "medulla-oblongata-fj1831",
+      "objectName": "Medulla Oblongata (FJ1831)",
+      "displayName": "Medulla Oblongata (FJ1831)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_medulla_oblongata_FJ1831"
+      ],
+      "geometry": {
+        "vertices": 3281,
+        "polygons": 6060,
+        "triangles": 6060
+      },
+      "transform": {
+        "location": [
+          -6.648355007,
+          7.426361084,
+          20.640014648
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -6.648355007,
+          0.0,
+          1.0,
+          0.0,
+          7.426361084,
+          0.0,
+          0.0,
+          1.0,
+          20.640014648,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 46,
+      "id": "midbrain-fj1770",
+      "objectName": "Midbrain (FJ1770)",
+      "displayName": "Midbrain (FJ1770)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_midbrain_FJ1770"
+      ],
+      "geometry": {
+        "vertices": 4157,
+        "polygons": 6468,
+        "triangles": 6468
+      },
+      "transform": {
+        "location": [
+          7.355585575,
+          -5.988441467,
+          72.505004883
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          7.355585575,
+          0.0,
+          1.0,
+          0.0,
+          -5.988441467,
+          0.0,
+          0.0,
+          1.0,
+          72.505004883,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 47,
+      "id": "midbrain-fj1817",
+      "objectName": "Midbrain (FJ1817)",
+      "displayName": "Midbrain (FJ1817)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_midbrain_FJ1817"
+      ],
+      "geometry": {
+        "vertices": 4050,
+        "polygons": 6440,
+        "triangles": 6440
+      },
+      "transform": {
+        "location": [
+          -7.302082062,
+          -6.003791809,
+          72.510009766
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -7.302082062,
+          0.0,
+          1.0,
+          0.0,
+          -6.003791809,
+          0.0,
+          0.0,
+          1.0,
+          72.510009766,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 48,
+      "id": "middle-frontal-gyrus-fj1787",
+      "objectName": "Middle Frontal Gyrus (FJ1787)",
+      "displayName": "Middle Frontal Gyrus (FJ1787)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_middle_frontal_gyrus_FJ1787"
+      ],
+      "geometry": {
+        "vertices": 1973,
+        "polygons": 3416,
+        "triangles": 3416
+      },
+      "transform": {
+        "location": [
+          32.549541473,
+          -41.420684814,
+          126.905029297
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          32.549541473,
+          0.0,
+          1.0,
+          0.0,
+          -41.420684814,
+          0.0,
+          0.0,
+          1.0,
+          126.905029297,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 49,
+      "id": "middle-frontal-gyrus-fj1788",
+      "objectName": "Middle Frontal Gyrus (FJ1788)",
+      "displayName": "Middle Frontal Gyrus (FJ1788)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_middle_frontal_gyrus_FJ1788"
+      ],
+      "geometry": {
+        "vertices": 1960,
+        "polygons": 3326,
+        "triangles": 3326
+      },
+      "transform": {
+        "location": [
+          -32.545257568,
+          -41.254180908,
+          126.864990234
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -32.545257568,
+          0.0,
+          1.0,
+          0.0,
+          -41.254180908,
+          0.0,
+          0.0,
+          1.0,
+          126.864990234,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 50,
+      "id": "middle-temporal-gyrus-fj1789",
+      "objectName": "Middle Temporal Gyrus (FJ1789)",
+      "displayName": "Middle Temporal Gyrus (FJ1789)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_middle_temporal_gyrus_FJ1789"
+      ],
+      "geometry": {
+        "vertices": 1528,
+        "polygons": 2710,
+        "triangles": 2710
+      },
+      "transform": {
+        "location": [
+          51.685295105,
+          5.791313171,
+          74.554931641
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          51.685295105,
+          0.0,
+          1.0,
+          0.0,
+          5.791313171,
+          0.0,
+          0.0,
+          1.0,
+          74.554931641,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 51,
+      "id": "middle-temporal-gyrus-fj1790",
+      "objectName": "Middle Temporal Gyrus (FJ1790)",
+      "displayName": "Middle Temporal Gyrus (FJ1790)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_middle_temporal_gyrus_FJ1790"
+      ],
+      "geometry": {
+        "vertices": 1563,
+        "polygons": 2754,
+        "triangles": 2754
+      },
+      "transform": {
+        "location": [
+          -51.487754822,
+          5.642158508,
+          74.569946289
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -51.487754822,
+          0.0,
+          1.0,
+          0.0,
+          5.642158508,
+          0.0,
+          0.0,
+          1.0,
+          74.569946289,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 52,
+      "id": "occipital-lobe-fj1791",
+      "objectName": "Occipital Lobe (FJ1791)",
+      "displayName": "Occipital Lobe (FJ1791)",
+      "anatomicalGroup": "Occipital Lobe",
+      "collections": [
+        "Occipital Lobe"
+      ],
+      "materials": [
+        "mat_occipital_lobe_FJ1791"
+      ],
+      "geometry": {
+        "vertices": 2538,
+        "polygons": 4390,
+        "triangles": 4390
+      },
+      "transform": {
+        "location": [
+          22.497114182,
+          53.96346283,
+          80.155029297
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          22.497114182,
+          0.0,
+          1.0,
+          0.0,
+          53.96346283,
+          0.0,
+          0.0,
+          1.0,
+          80.155029297,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 53,
+      "id": "occipital-lobe-fj1792",
+      "objectName": "Occipital Lobe (FJ1792)",
+      "displayName": "Occipital Lobe (FJ1792)",
+      "anatomicalGroup": "Occipital Lobe",
+      "collections": [
+        "Occipital Lobe"
+      ],
+      "materials": [
+        "mat_occipital_lobe_FJ1792"
+      ],
+      "geometry": {
+        "vertices": 2625,
+        "polygons": 4564,
+        "triangles": 4564
+      },
+      "transform": {
+        "location": [
+          -22.512189865,
+          53.92011261,
+          80.150024414
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -22.512189865,
+          0.0,
+          1.0,
+          0.0,
+          53.92011261,
+          0.0,
+          0.0,
+          1.0,
+          80.150024414,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 54,
+      "id": "optic-chiasm-fj1771",
+      "objectName": "Optic Chiasm (FJ1771)",
+      "displayName": "Optic Chiasm (FJ1771)",
+      "anatomicalGroup": "Visual Pathway",
+      "collections": [
+        "Visual Pathway"
+      ],
+      "materials": [
+        "mat_optic_chiasm_FJ1771"
+      ],
+      "geometry": {
+        "vertices": 457,
+        "polygons": 898,
+        "triangles": 898
+      },
+      "transform": {
+        "location": [
+          3.672824144,
+          -30.006538391,
+          75.459960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          3.672824144,
+          0.0,
+          1.0,
+          0.0,
+          -30.006538391,
+          0.0,
+          0.0,
+          1.0,
+          75.459960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 55,
+      "id": "optic-chiasm-fj1818",
+      "objectName": "Optic Chiasm (FJ1818)",
+      "displayName": "Optic Chiasm (FJ1818)",
+      "anatomicalGroup": "Visual Pathway",
+      "collections": [
+        "Visual Pathway"
+      ],
+      "materials": [
+        "mat_optic_chiasm_FJ1818"
+      ],
+      "geometry": {
+        "vertices": 452,
+        "polygons": 890,
+        "triangles": 890
+      },
+      "transform": {
+        "location": [
+          -3.638721943,
+          -30.005531311,
+          75.465087891
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -3.638721943,
+          0.0,
+          1.0,
+          0.0,
+          -30.005531311,
+          0.0,
+          0.0,
+          1.0,
+          75.465087891,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 56,
+      "id": "optic-tract-fj1773",
+      "objectName": "Optic Tract (FJ1773)",
+      "displayName": "Optic Tract (FJ1773)",
+      "anatomicalGroup": "Visual Pathway",
+      "collections": [
+        "Visual Pathway"
+      ],
+      "materials": [
+        "mat_optic_tract_FJ1773"
+      ],
+      "geometry": {
+        "vertices": 1194,
+        "polygons": 2336,
+        "triangles": 2336
+      },
+      "transform": {
+        "location": [
+          13.048559189,
+          -13.261238098,
+          75.5
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          13.048559189,
+          0.0,
+          1.0,
+          0.0,
+          -13.261238098,
+          0.0,
+          0.0,
+          1.0,
+          75.5,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 57,
+      "id": "optic-tract-fj1820",
+      "objectName": "Optic Tract (FJ1820)",
+      "displayName": "Optic Tract (FJ1820)",
+      "anatomicalGroup": "Visual Pathway",
+      "collections": [
+        "Visual Pathway"
+      ],
+      "materials": [
+        "mat_optic_tract_FJ1820"
+      ],
+      "geometry": {
+        "vertices": 1195,
+        "polygons": 2332,
+        "triangles": 2332
+      },
+      "transform": {
+        "location": [
+          -12.993067741,
+          -13.2707901,
+          75.489990234
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -12.993067741,
+          0.0,
+          1.0,
+          0.0,
+          -13.2707901,
+          0.0,
+          0.0,
+          1.0,
+          75.489990234,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 58,
+      "id": "orbital-gyrus-fj1793",
+      "objectName": "Orbital Gyrus (FJ1793)",
+      "displayName": "Orbital Gyrus (FJ1793)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_orbital_gyrus_FJ1793"
+      ],
+      "geometry": {
+        "vertices": 1587,
+        "polygons": 2750,
+        "triangles": 2750
+      },
+      "transform": {
+        "location": [
+          21.59107399,
+          -56.401237488,
+          84.344970703
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          21.59107399,
+          0.0,
+          1.0,
+          0.0,
+          -56.401237488,
+          0.0,
+          0.0,
+          1.0,
+          84.344970703,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 59,
+      "id": "orbital-gyrus-fj1794",
+      "objectName": "Orbital Gyrus (FJ1794)",
+      "displayName": "Orbital Gyrus (FJ1794)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_orbital_gyrus_FJ1794"
+      ],
+      "geometry": {
+        "vertices": 1568,
+        "polygons": 2568,
+        "triangles": 2568
+      },
+      "transform": {
+        "location": [
+          -21.538475037,
+          -56.366188049,
+          84.479980469
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -21.538475037,
+          0.0,
+          1.0,
+          0.0,
+          -56.366188049,
+          0.0,
+          0.0,
+          1.0,
+          84.479980469,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 60,
+      "id": "parahippocampal-gyrus-fj1785",
+      "objectName": "Parahippocampal Gyrus (FJ1785)",
+      "displayName": "Parahippocampal Gyrus (FJ1785)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_parahippocampal_gyrus_FJ1785"
+      ],
+      "geometry": {
+        "vertices": 435,
+        "polygons": 740,
+        "triangles": 740
+      },
+      "transform": {
+        "location": [
+          20.103481293,
+          -0.730239868,
+          68.165039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          20.103481293,
+          0.0,
+          1.0,
+          0.0,
+          -0.730239868,
+          0.0,
+          0.0,
+          1.0,
+          68.165039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 61,
+      "id": "parahippocampal-gyrus-fj1786",
+      "objectName": "Parahippocampal Gyrus (FJ1786)",
+      "displayName": "Parahippocampal Gyrus (FJ1786)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_parahippocampal_gyrus_FJ1786"
+      ],
+      "geometry": {
+        "vertices": 482,
+        "polygons": 882,
+        "triangles": 882
+      },
+      "transform": {
+        "location": [
+          -20.048059464,
+          -0.766990662,
+          68.229980469
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -20.048059464,
+          0.0,
+          1.0,
+          0.0,
+          -0.766990662,
+          0.0,
+          0.0,
+          1.0,
+          68.229980469,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 62,
+      "id": "pineal-gland-fj1795",
+      "objectName": "Pineal Gland (FJ1795)",
+      "displayName": "Pineal Gland (FJ1795)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_pineal_gland_FJ1795"
+      ],
+      "geometry": {
+        "vertices": 292,
+        "polygons": 580,
+        "triangles": 580
+      },
+      "transform": {
+        "location": [
+          0.160141885,
+          10.385612488,
+          79.53503418
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          0.160141885,
+          0.0,
+          1.0,
+          0.0,
+          10.385612488,
+          0.0,
+          0.0,
+          1.0,
+          79.53503418,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 63,
+      "id": "pons-fj1775",
+      "objectName": "Pons (FJ1775)",
+      "displayName": "Pons (FJ1775)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_pons_FJ1775"
+      ],
+      "geometry": {
+        "vertices": 5764,
+        "polygons": 10304,
+        "triangles": 10304
+      },
+      "transform": {
+        "location": [
+          10.573797226,
+          -4.518638611,
+          51.879882812
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          10.573797226,
+          0.0,
+          1.0,
+          0.0,
+          -4.518638611,
+          0.0,
+          0.0,
+          1.0,
+          51.879882812,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 64,
+      "id": "pons-fj1822",
+      "objectName": "Pons (FJ1822)",
+      "displayName": "Pons (FJ1822)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_pons_FJ1822"
+      ],
+      "geometry": {
+        "vertices": 6179,
+        "polygons": 10346,
+        "triangles": 10346
+      },
+      "transform": {
+        "location": [
+          -10.485289574,
+          -4.516891479,
+          51.875
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -10.485289574,
+          0.0,
+          1.0,
+          0.0,
+          -4.516891479,
+          0.0,
+          0.0,
+          1.0,
+          51.875,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 65,
+      "id": "postcentral-gyrus-somatosensory-fj1797",
+      "objectName": "Postcentral Gyrus (Somatosensory) (FJ1797)",
+      "displayName": "Postcentral Gyrus (Somatosensory) (FJ1797)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_postcentral_gyrus_FJ1797"
+      ],
+      "geometry": {
+        "vertices": 2033,
+        "polygons": 3604,
+        "triangles": 3604
+      },
+      "transform": {
+        "location": [
+          34.574768066,
+          19.17111969,
+          129.290039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          34.574768066,
+          0.0,
+          1.0,
+          0.0,
+          19.17111969,
+          0.0,
+          0.0,
+          1.0,
+          129.290039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 66,
+      "id": "postcentral-gyrus-somatosensory-fj1798",
+      "objectName": "Postcentral Gyrus (Somatosensory) (FJ1798)",
+      "displayName": "Postcentral Gyrus (Somatosensory) (FJ1798)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_postcentral_gyrus_FJ1798"
+      ],
+      "geometry": {
+        "vertices": 2045,
+        "polygons": 3604,
+        "triangles": 3604
+      },
+      "transform": {
+        "location": [
+          -34.394706726,
+          19.252368927,
+          129.415039062
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -34.394706726,
+          0.0,
+          1.0,
+          0.0,
+          19.252368927,
+          0.0,
+          0.0,
+          1.0,
+          129.415039062,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 67,
+      "id": "posterior-commissure-fj1799",
+      "objectName": "Posterior Commissure (FJ1799)",
+      "displayName": "Posterior Commissure (FJ1799)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_posterior_commissure_FJ1799"
+      ],
+      "geometry": {
+        "vertices": 419,
+        "polygons": 834,
+        "triangles": 834
+      },
+      "transform": {
+        "location": [
+          -0.039983094,
+          1.704856873,
+          80.334960938
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -0.039983094,
+          0.0,
+          1.0,
+          0.0,
+          1.704856873,
+          0.0,
+          0.0,
+          1.0,
+          80.334960938,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 68,
+      "id": "precentral-gyrus-motor-cortex-fj1800",
+      "objectName": "Precentral Gyrus (Motor Cortex) (FJ1800)",
+      "displayName": "Precentral Gyrus (Motor Cortex) (FJ1800)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_precentral_gyrus_FJ1800"
+      ],
+      "geometry": {
+        "vertices": 2336,
+        "polygons": 4042,
+        "triangles": 4042
+      },
+      "transform": {
+        "location": [
+          32.418151855,
+          3.20916748,
+          129.194946289
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          32.418151855,
+          0.0,
+          1.0,
+          0.0,
+          3.20916748,
+          0.0,
+          0.0,
+          1.0,
+          129.194946289,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 69,
+      "id": "precentral-gyrus-motor-cortex-fj1801",
+      "objectName": "Precentral Gyrus (Motor Cortex) (FJ1801)",
+      "displayName": "Precentral Gyrus (Motor Cortex) (FJ1801)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_precentral_gyrus_FJ1801"
+      ],
+      "geometry": {
+        "vertices": 2382,
+        "polygons": 4042,
+        "triangles": 4042
+      },
+      "transform": {
+        "location": [
+          -32.20810318,
+          3.263015747,
+          129.050048828
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -32.20810318,
+          0.0,
+          1.0,
+          0.0,
+          3.263015747,
+          0.0,
+          0.0,
+          1.0,
+          129.050048828,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 70,
+      "id": "putamen-fj1776",
+      "objectName": "Putamen (FJ1776)",
+      "displayName": "Putamen (FJ1776)",
+      "anatomicalGroup": "Basal Ganglia",
+      "collections": [
+        "Basal Ganglia"
+      ],
+      "materials": [
+        "mat_putamen_FJ1776"
+      ],
+      "geometry": {
+        "vertices": 3642,
+        "polygons": 7056,
+        "triangles": 7056
+      },
+      "transform": {
+        "location": [
+          25.994840622,
+          -21.682441711,
+          93.985107422
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          25.994840622,
+          0.0,
+          1.0,
+          0.0,
+          -21.682441711,
+          0.0,
+          0.0,
+          1.0,
+          93.985107422,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 71,
+      "id": "putamen-fj1823",
+      "objectName": "Putamen (FJ1823)",
+      "displayName": "Putamen (FJ1823)",
+      "anatomicalGroup": "Basal Ganglia",
+      "collections": [
+        "Basal Ganglia"
+      ],
+      "materials": [
+        "mat_putamen_FJ1823"
+      ],
+      "geometry": {
+        "vertices": 3690,
+        "polygons": 7064,
+        "triangles": 7064
+      },
+      "transform": {
+        "location": [
+          -25.935407639,
+          -21.681785583,
+          93.985107422
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -25.935407639,
+          0.0,
+          1.0,
+          0.0,
+          -21.681785583,
+          0.0,
+          0.0,
+          1.0,
+          93.985107422,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 72,
+      "id": "stria-medullaris-fj1777",
+      "objectName": "Stria Medullaris (FJ1777)",
+      "displayName": "Stria Medullaris (FJ1777)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_stria_medullaris_FJ1777"
+      ],
+      "geometry": {
+        "vertices": 586,
+        "polygons": 926,
+        "triangles": 926
+      },
+      "transform": {
+        "location": [
+          1.934854031,
+          -9.953086853,
+          88.564941406
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          1.934854031,
+          0.0,
+          1.0,
+          0.0,
+          -9.953086853,
+          0.0,
+          0.0,
+          1.0,
+          88.564941406,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 73,
+      "id": "stria-medullaris-fj1824",
+      "objectName": "Stria Medullaris (FJ1824)",
+      "displayName": "Stria Medullaris (FJ1824)",
+      "anatomicalGroup": "White Matter Tracts",
+      "collections": [
+        "White Matter Tracts"
+      ],
+      "materials": [
+        "mat_stria_medullaris_FJ1824"
+      ],
+      "geometry": {
+        "vertices": 539,
+        "polygons": 848,
+        "triangles": 848
+      },
+      "transform": {
+        "location": [
+          -1.890504599,
+          -9.922889709,
+          88.554931641
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -1.890504599,
+          0.0,
+          1.0,
+          0.0,
+          -9.922889709,
+          0.0,
+          0.0,
+          1.0,
+          88.554931641,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 74,
+      "id": "superior-colliculus-fj1779",
+      "objectName": "Superior Colliculus (FJ1779)",
+      "displayName": "Superior Colliculus (FJ1779)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_superior_colliculus_FJ1779"
+      ],
+      "geometry": {
+        "vertices": 93,
+        "polygons": 180,
+        "triangles": 180
+      },
+      "transform": {
+        "location": [
+          3.999340534,
+          4.011711121,
+          75.869995117
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          3.999340534,
+          0.0,
+          1.0,
+          0.0,
+          4.011711121,
+          0.0,
+          0.0,
+          1.0,
+          75.869995117,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 75,
+      "id": "superior-colliculus-fj1826",
+      "objectName": "Superior Colliculus (FJ1826)",
+      "displayName": "Superior Colliculus (FJ1826)",
+      "anatomicalGroup": "Brainstem + Cerebellum",
+      "collections": [
+        "Brainstem + Cerebellum"
+      ],
+      "materials": [
+        "mat_superior_colliculus_FJ1826"
+      ],
+      "geometry": {
+        "vertices": 91,
+        "polygons": 176,
+        "triangles": 176
+      },
+      "transform": {
+        "location": [
+          -3.988316059,
+          3.995758057,
+          75.824951172
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -3.988316059,
+          0.0,
+          1.0,
+          0.0,
+          3.995758057,
+          0.0,
+          0.0,
+          1.0,
+          75.824951172,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 76,
+      "id": "superior-frontal-gyrus-fj1833",
+      "objectName": "Superior Frontal Gyrus (FJ1833)",
+      "displayName": "Superior Frontal Gyrus (FJ1833)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_superior_frontal_gyrus_FJ1833"
+      ],
+      "geometry": {
+        "vertices": 3625,
+        "polygons": 6452,
+        "triangles": 6452
+      },
+      "transform": {
+        "location": [
+          16.626720428,
+          -36.423233032,
+          126.820068359
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          16.626720428,
+          0.0,
+          1.0,
+          0.0,
+          -36.423233032,
+          0.0,
+          0.0,
+          1.0,
+          126.820068359,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 77,
+      "id": "superior-frontal-gyrus-fj1834",
+      "objectName": "Superior Frontal Gyrus (FJ1834)",
+      "displayName": "Superior Frontal Gyrus (FJ1834)",
+      "anatomicalGroup": "Frontal Lobe",
+      "collections": [
+        "Frontal Lobe"
+      ],
+      "materials": [
+        "mat_superior_frontal_gyrus_FJ1834"
+      ],
+      "geometry": {
+        "vertices": 3671,
+        "polygons": 6450,
+        "triangles": 6450
+      },
+      "transform": {
+        "location": [
+          -16.671312332,
+          -36.424232483,
+          126.715087891
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -16.671312332,
+          0.0,
+          1.0,
+          0.0,
+          -36.424232483,
+          0.0,
+          0.0,
+          1.0,
+          126.715087891,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 78,
+      "id": "superior-parietal-lobule-fj1835",
+      "objectName": "Superior Parietal Lobule (FJ1835)",
+      "displayName": "Superior Parietal Lobule (FJ1835)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_superior_parietal_lobule_FJ1835"
+      ],
+      "geometry": {
+        "vertices": 3181,
+        "polygons": 5364,
+        "triangles": 5364
+      },
+      "transform": {
+        "location": [
+          18.807155609,
+          53.295204163,
+          118.859985352
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          18.807155609,
+          0.0,
+          1.0,
+          0.0,
+          53.295204163,
+          0.0,
+          0.0,
+          1.0,
+          118.859985352,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 79,
+      "id": "superior-parietal-lobule-fj1836",
+      "objectName": "Superior Parietal Lobule (FJ1836)",
+      "displayName": "Superior Parietal Lobule (FJ1836)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_superior_parietal_lobule_FJ1836"
+      ],
+      "geometry": {
+        "vertices": 3241,
+        "polygons": 5640,
+        "triangles": 5640
+      },
+      "transform": {
+        "location": [
+          -18.833192825,
+          53.377365112,
+          118.844970703
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -18.833192825,
+          0.0,
+          1.0,
+          0.0,
+          53.377365112,
+          0.0,
+          0.0,
+          1.0,
+          118.844970703,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 80,
+      "id": "superior-temporal-gyrus-fj1837",
+      "objectName": "Superior Temporal Gyrus (FJ1837)",
+      "displayName": "Superior Temporal Gyrus (FJ1837)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_superior_temporal_gyrus_FJ1837"
+      ],
+      "geometry": {
+        "vertices": 1039,
+        "polygons": 1804,
+        "triangles": 1804
+      },
+      "transform": {
+        "location": [
+          45.203742981,
+          -15.868537903,
+          83.775024414
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          45.203742981,
+          0.0,
+          1.0,
+          0.0,
+          -15.868537903,
+          0.0,
+          0.0,
+          1.0,
+          83.775024414,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 81,
+      "id": "superior-temporal-gyrus-fj1838",
+      "objectName": "Superior Temporal Gyrus (FJ1838)",
+      "displayName": "Superior Temporal Gyrus (FJ1838)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_superior_temporal_gyrus_FJ1838"
+      ],
+      "geometry": {
+        "vertices": 1082,
+        "polygons": 1892,
+        "triangles": 1892
+      },
+      "transform": {
+        "location": [
+          -45.123504639,
+          -15.880340576,
+          83.780029297
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -45.123504639,
+          0.0,
+          1.0,
+          0.0,
+          -15.880340576,
+          0.0,
+          0.0,
+          1.0,
+          83.780029297,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 82,
+      "id": "superior-temporal-gyrus-fj1839",
+      "objectName": "Superior Temporal Gyrus (FJ1839)",
+      "displayName": "Superior Temporal Gyrus (FJ1839)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_superior_temporal_gyrus_FJ1839"
+      ],
+      "geometry": {
+        "vertices": 1200,
+        "polygons": 2264,
+        "triangles": 2264
+      },
+      "transform": {
+        "location": [
+          54.519893646,
+          16.539417267,
+          88.945068359
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          54.519893646,
+          0.0,
+          1.0,
+          0.0,
+          16.539417267,
+          0.0,
+          0.0,
+          1.0,
+          88.945068359,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 83,
+      "id": "superior-temporal-gyrus-fj1840",
+      "objectName": "Superior Temporal Gyrus (FJ1840)",
+      "displayName": "Superior Temporal Gyrus (FJ1840)",
+      "anatomicalGroup": "Temporal Lobe",
+      "collections": [
+        "Temporal Lobe"
+      ],
+      "materials": [
+        "mat_superior_temporal_gyrus_FJ1840"
+      ],
+      "geometry": {
+        "vertices": 1220,
+        "polygons": 2264,
+        "triangles": 2264
+      },
+      "transform": {
+        "location": [
+          -54.546157837,
+          16.600666046,
+          88.890014648
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -54.546157837,
+          0.0,
+          1.0,
+          0.0,
+          16.600666046,
+          0.0,
+          0.0,
+          1.0,
+          88.890014648,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 84,
+      "id": "supramarginal-gyrus-fj1841",
+      "objectName": "Supramarginal Gyrus (FJ1841)",
+      "displayName": "Supramarginal Gyrus (FJ1841)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_supramarginal_gyrus_FJ1841"
+      ],
+      "geometry": {
+        "vertices": 1323,
+        "polygons": 2344,
+        "triangles": 2344
+      },
+      "transform": {
+        "location": [
+          46.645992279,
+          20.976615906,
+          117.530029297
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          46.645992279,
+          0.0,
+          1.0,
+          0.0,
+          20.976615906,
+          0.0,
+          0.0,
+          1.0,
+          117.530029297,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 85,
+      "id": "supramarginal-gyrus-fj1842",
+      "objectName": "Supramarginal Gyrus (FJ1842)",
+      "displayName": "Supramarginal Gyrus (FJ1842)",
+      "anatomicalGroup": "Parietal Lobe",
+      "collections": [
+        "Parietal Lobe"
+      ],
+      "materials": [
+        "mat_supramarginal_gyrus_FJ1842"
+      ],
+      "geometry": {
+        "vertices": 1368,
+        "polygons": 2314,
+        "triangles": 2314
+      },
+      "transform": {
+        "location": [
+          -46.370456696,
+          20.988262177,
+          117.409912109
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -46.370456696,
+          0.0,
+          1.0,
+          0.0,
+          20.988262177,
+          0.0,
+          0.0,
+          1.0,
+          117.409912109,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 86,
+      "id": "thalamus-fj1782",
+      "objectName": "Thalamus (FJ1782)",
+      "displayName": "Thalamus (FJ1782)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_thalamus_FJ1782"
+      ],
+      "geometry": {
+        "vertices": 853,
+        "polygons": 1702,
+        "triangles": 1702
+      },
+      "transform": {
+        "location": [
+          12.318657875,
+          -4.836288452,
+          89.409912109
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          12.318657875,
+          0.0,
+          1.0,
+          0.0,
+          -4.836288452,
+          0.0,
+          0.0,
+          1.0,
+          89.409912109,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 87,
+      "id": "thalamus-fj1827",
+      "objectName": "Thalamus (FJ1827)",
+      "displayName": "Thalamus (FJ1827)",
+      "anatomicalGroup": "Limbic / Deep",
+      "collections": [
+        "Limbic / Deep"
+      ],
+      "materials": [
+        "mat_thalamus_FJ1827"
+      ],
+      "geometry": {
+        "vertices": 381,
+        "polygons": 758,
+        "triangles": 758
+      },
+      "transform": {
+        "location": [
+          -12.248482704,
+          -4.853736877,
+          89.425048828
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          -12.248482704,
+          0.0,
+          1.0,
+          0.0,
+          -4.853736877,
+          0.0,
+          0.0,
+          1.0,
+          89.425048828,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    },
+    {
+      "index": 88,
+      "id": "third-ventricle-fj1730",
+      "objectName": "Third Ventricle (FJ1730)",
+      "displayName": "Third Ventricle (FJ1730)",
+      "anatomicalGroup": "Ventricles",
+      "collections": [
+        "Ventricles"
+      ],
+      "materials": [
+        "mat_third_ventricle_FJ1730"
+      ],
+      "geometry": {
+        "vertices": 1994,
+        "polygons": 3870,
+        "triangles": 3870
+      },
+      "transform": {
+        "location": [
+          0.000636876,
+          -9.837486267,
+          84.635009766
+        ],
+        "rotationMode": "XYZ",
+        "rotationEuler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "matrixWorld": [
+          1.0,
+          0.0,
+          0.0,
+          0.000636876,
+          0.0,
+          1.0,
+          0.0,
+          -9.837486267,
+          0.0,
+          0.0,
+          1.0,
+          84.635009766,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "sourceVisibility": {
+        "hideViewport": false,
+        "hideRender": false
+      }
+    }
+  ],
+  "validation": {
+    "blendSaved": true,
+    "glbHeader": "glTF 2.0",
+    "glbByteLength": 8829964,
+    "allRegionIdsExportedAsNodeExtras": true,
+    "independentMeshCountMatches": true,
+    "relativeTransformsPreserved": true,
+    "sourcePathUntouched": true
+  }
+}
