@@ -1272,8 +1272,6 @@ function renderVillainCards() {
 
     const open = document.createElement("span");
     open.className = "card-open";
-    const visual = document.createElement("span");
-    visual.className = "card-visual";
     const label = document.createElement("span");
     label.className = "card-label";
     const pill = document.createElement("span");
@@ -1283,6 +1281,10 @@ function renderVillainCards() {
     charName.className = "card-char";
     charName.textContent = villain.charName;
     label.append(pill, charName);
+    const inner = document.createElement("span");
+    inner.className = "card-open-inner";
+    const visual = document.createElement("span");
+    visual.className = "card-visual";
     const actionFigure = document.createElement("span");
     actionFigure.className = "card-figure";
     const action = document.createElement("img");
@@ -1290,7 +1292,7 @@ function renderVillainCards() {
     action.src = villain.actionImage;
     action.alt = "";
     actionFigure.append(action);
-    visual.append(label, actionFigure);
+    visual.append(actionFigure);
 
     const copy = document.createElement("span");
     copy.className = "card-copy";
@@ -1315,7 +1317,8 @@ function renderVillainCards() {
       tags.append(tag);
     });
     copy.append(description, exampleKicker, example, keywordKicker, tags);
-    open.append(visual, copy);
+    inner.append(label, visual, copy);
+    open.append(inner);
     card.append(compact, open);
     card.addEventListener("click", () => {
       const target = selections.find((item) => item.id === activeSelectionId);
@@ -2063,6 +2066,7 @@ const logScreen = document.querySelector("#log-screen");
 const logSheet = document.querySelector("#log-sheet");
 let logView = { year: 2026, month: 11 };
 let logCursor = "";
+let logTab = "calendar";
 
 function resetReportStage() {
   clearReportTimers();
@@ -2437,6 +2441,19 @@ function regionLabel(villain) {
 
 function seedLogs() {
   return {
+    "2026-12-01": {
+      caseNo: "#2026-1201",
+      region: "배외측 전전두엽(dlPFC)",
+      items: [
+        {
+          id: "BINO",
+          name: "흑백논리",
+          charName: "비노",
+          sentence: "회의에서 지적을 한 번 받았으니 나는 무능한 사람이야.",
+          rewrite: "지적 한 번은 고칠 지점일 뿐, 내가 해온 일 전체가 실패한 것은 아니다.",
+        },
+      ],
+    },
     "2026-12-03": {
       caseNo: "#2026-1203",
       region: "편도체(Amygdala)",
@@ -2447,6 +2464,33 @@ function seedLogs() {
           charName: "붐",
           sentence: "발표 자료에 오타를 하나 발견했으니 이번 프로젝트는 완전히 망할 거야.",
           rewrite: "오타 하나만 수정하면 전체 발표 흐름에는 큰 문제가 없다.",
+        },
+      ],
+    },
+    "2026-12-05": {
+      caseNo: "#2026-1205",
+      region: "편도체(Amygdala)",
+      items: [
+        {
+          id: "BINO",
+          name: "흑백논리",
+          charName: "비노",
+          sentence: "답장이 늦는 걸 보니 상대는 나를 완전히 거절한 거야.",
+          rewrite: "답장이 늦은 데는 다른 일정이 있을 수 있고, 관계 전체가 끊긴 것은 아니다.",
+        },
+        {
+          id: "COPY",
+          name: "과잉일반화",
+          charName: "카피",
+          sentence: "이번에도 일정이 밀렸으니 나는 항상 마감을 놓쳐.",
+          rewrite: "이번 일정은 밀렸지만, 지난 마감들은 지킨 적이 더 많다.",
+        },
+        {
+          id: "READ",
+          name: "독심술",
+          charName: "리드",
+          sentence: "친구가 한숨을 쉰 건 내 이야기 때문임이 분명해.",
+          rewrite: "한숨의 이유는 물어보기 전에는 알 수 없다.",
         },
       ],
     },
@@ -2467,6 +2511,26 @@ function seedLogs() {
           charName: "리드",
           sentence: "팀장님이 내 보고서를 보고 표정이 굳으셨어. 분명 나를 무능하다고 생각하실 거야.",
           rewrite: "표정이 굳으신 건 다른 업무 때문일 수도 있으니 피드백을 직접 여쭤보자.",
+        },
+      ],
+    },
+    "2026-12-10": {
+      caseNo: "#2026-1210",
+      region: "전대상피질(ACC)",
+      items: [
+        {
+          id: "BINO",
+          name: "흑백논리",
+          charName: "비노",
+          sentence: "연습이 완벽하지 않았으니 오늘 발표는 실패나 다름없어.",
+          rewrite: "준비에 빈칸이 있어도, 전달할 핵심은 이미 정리되어 있다.",
+        },
+        {
+          id: "COPY",
+          name: "과잉일반화",
+          charName: "카피",
+          sentence: "질문 하나에 막혔으니 나는 발표를 못하는 사람이야.",
+          rewrite: "한 질문에서 멈춘 것이지, 발표 전체가 무너진 것은 아니다.",
         },
       ],
     },
@@ -2496,15 +2560,38 @@ function seedLogs() {
         },
       ],
     },
+    "2026-12-17": {
+      caseNo: "#2026-1217",
+      region: "배외측 전전두엽(dlPFC)",
+      items: [
+        {
+          id: "BINO",
+          name: "흑백논리",
+          charName: "비노",
+          sentence: "오늘 컨디션이 좋지 않으니 아무것도 제대로 못 할 거야.",
+          rewrite: "컨디션이 낮은 날에도 할 수 있는 만큼만 정리하면 충분하다.",
+        },
+      ],
+    },
   };
 }
 
 function ensureLogSeed() {
   const logs = readLogs();
-  if (Object.keys(logs).length) return logs;
   const seeded = seedLogs();
-  writeLogs(seeded);
-  return seeded;
+  if (!Object.keys(logs).length) {
+    writeLogs(seeded);
+    return seeded;
+  }
+  let changed = false;
+  Object.entries(seeded).forEach(([key, value]) => {
+    if (!logs[key]) {
+      logs[key] = value;
+      changed = true;
+    }
+  });
+  if (changed) writeLogs(logs);
+  return logs;
 }
 
 function archiveTodayLog() {
@@ -2560,6 +2647,151 @@ function tallyLogs(logs) {
     return label;
   };
   return { total, villain: top(names), region: top(regions) };
+}
+
+function monthRecords(logs, year, month) {
+  const prefix = `${year}-${String(month + 1).padStart(2, "0")}-`;
+  return Object.keys(logs)
+    .filter((key) => key.startsWith(prefix) && logs[key]?.items?.length)
+    .sort()
+    .map((key) => ({
+      key,
+      day: Number(key.slice(-2)),
+      count: logs[key].items.length,
+      lead: logs[key].items[0],
+    }));
+}
+
+function distortionRanks(logs) {
+  const map = new Map();
+  Object.values(logs).forEach((day) => {
+    (day.items || []).forEach((item) => {
+      const key = item.id || `${item.name}-${item.charName}`;
+      const prev = map.get(key) || {
+        id: item.id,
+        name: item.name,
+        charName: item.charName,
+        count: 0,
+      };
+      prev.count += 1;
+      map.set(key, prev);
+    });
+  });
+  return [...map.values()].sort((a, b) => b.count - a.count || String(a.name).localeCompare(String(b.name), "ko"));
+}
+
+function renderDistortions(logs) {
+  const ranks = distortionRanks(logs);
+  const total = ranks.reduce((sum, entry) => sum + entry.count, 0);
+  const max = ranks[0]?.count || 1;
+  const rows = ranks.map((entry) => {
+    const width = (entry.count / max) * 100;
+    const icon = entry.id
+      ? `<img class="distort-icon" src="./빌런/${escapeLog(entry.id)}/${escapeLog(entry.id)}_hurt.png" alt="">`
+      : `<span class="distort-icon"></span>`;
+    return `
+      <div class="distort-row">
+        <span class="distort-name">${escapeLog(entry.name)} (${escapeLog(entry.charName)})</span>
+        ${icon}
+        <span class="distort-track"><span class="distort-bar" style="width:${width}%"></span></span>
+        <span class="distort-count">(${entry.count}건)</span>
+      </div>
+    `;
+  }).join("");
+  const top = ranks[0];
+  const share = top && total ? Math.round((top.count / total) * 100) : 0;
+  const note = top && (top.id === "BINO" || top.name === "흑백논리")
+    ? `이분법적 사고 완화 진행 중 (+${share}%)`
+    : `안정화 진행 중 (+${share}%)`;
+  const summary = top
+    ? `주요 취약 패턴: ${escapeLog(top.name)}(${escapeLog(top.charName)}) — ${note}`
+    : "주요 취약 패턴: 기록된 인지 왜곡이 없습니다.";
+  return `
+    <section class="distort-box">
+      <h2 class="distort-title">인지 왜곡 유형별 누적 발생 빈도 (TOP DISTORTIONS)</h2>
+      ${rows || `<p class="trend-empty">누적된 인지 왜곡 기록이 없습니다.</p>`}
+      <p class="distort-summary">${summary}</p>
+    </section>
+  `;
+}
+
+function renderTrend(logs, year, month) {
+  const points = monthRecords(logs, year, month);
+  const todayKey = logDateKey(displayedDate());
+  const width = 720;
+  const height = 380;
+  const padL = 58;
+  const padR = 36;
+  const padT = 96;
+  const padB = 64;
+  const yMax = Math.max(4, ...points.map((point) => point.count), 0);
+  const innerW = width - padL - padR;
+  const innerH = height - padT - padB;
+  const yAt = (count) => padT + (1 - count / yMax) * innerH;
+  const xAt = (index) => (points.length <= 1 ? padL + innerW / 2 : padL + (index / (points.length - 1)) * innerW);
+  const guides = [];
+  for (let tick = 0; tick <= yMax; tick += 1) {
+    const y = yAt(tick);
+    const guideClass = tick === 0 ? "trend-axis" : "trend-guide";
+    guides.push(`
+      <line class="${guideClass}" x1="${padL}" y1="${y}" x2="${width - padR}" y2="${y}"></line>
+      <text class="trend-ylabel" x="${padL - 10}" y="${y + 4}" text-anchor="end">${tick}건</text>
+    `);
+  }
+  const coords = points.map((point, index) => ({ ...point, x: xAt(index), y: yAt(point.count) }));
+  const line = coords.length > 1
+    ? `<polyline class="trend-line" points="${coords.map((point) => `${point.x},${point.y}`).join(" ")}"></polyline>`
+    : "";
+  const today = coords.find((point) => point.key === todayKey);
+  const todayLine = today
+    ? `<line class="trend-today-line" x1="${today.x}" y1="${padT}" x2="${today.x}" y2="${padT + innerH}"></line>`
+    : "";
+  const labels = coords.map((point) => {
+    const stem = `${String(month + 1).padStart(2, "0")}/${String(point.day).padStart(2, "0")}`;
+    if (point.key !== todayKey) {
+      return `<text class="trend-xlabel" x="${point.x}" y="${height - 18}" text-anchor="middle">${stem}</text>`;
+    }
+    return `
+      <text class="trend-xlabel is-today" x="${point.x}" y="${height - 28}" text-anchor="middle">
+        <tspan x="${point.x}" dy="0">${stem}</tspan>
+        <tspan x="${point.x}" dy="14">(오늘)</tspan>
+      </text>
+    `;
+  }).join("");
+  const marks = coords.map((point) => {
+    const lead = point.lead;
+    const stamp = lead?.id
+      ? `<img class="trend-stamp" src="./빌런/${escapeLog(lead.id)}/${escapeLog(lead.id)}_hurt.png" alt="">`
+      : "";
+    const selected = point.key === logCursor ? " is-selected" : "";
+    const label = `${month + 1}월 ${point.day}일 ${point.count}건`;
+    return `
+      <button type="button" class="trend-mark${selected}" data-date="${point.key}" style="left:${(point.x / width) * 100}%;top:${(point.y / height) * 100}%" aria-label="${escapeLog(label)}">
+        <span class="trend-seal">${stamp}<span class="trend-badge">${point.count}건</span></span>
+        <span class="trend-dot"></span>
+      </button>
+    `;
+  }).join("");
+  const tip = today
+    ? `<p class="trend-tip${today.y > padT + 48 ? " is-raised" : ""}" style="left:${(today.x / width) * 100}%;top:${today.y > padT + 48 ? "8%" : `${(today.y / height) * 100}%`}">오늘: ${today.count}건 안정화</p>`
+    : "";
+  const plot = points.length
+    ? `<div class="trend-plot">
+        <svg class="trend-svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="일별 인지 왜곡 발생 추이">
+          ${guides.join("")}
+          ${todayLine}
+          ${line}
+          ${labels}
+        </svg>
+        ${marks}
+        ${tip}
+      </div>`
+    : `<p class="trend-empty">이 달에는 기록된 인지 왜곡이 없습니다.</p>`;
+  return `
+    <h2 class="trend-title">일별 인지 왜곡 발생 및 안정화 추이 (DAILY TREND)</h2>
+    <div class="trend-board">${plot}</div>
+    ${renderDistortions(logs)}
+  `;
 }
 
 function shiftLogMonth(step) {
@@ -2678,13 +2910,23 @@ function renderLog() {
       </article>
     </section>
     <section class="log-body">
-      <div class="log-calendar">
-        <h2>${year}년 ${month + 1}월</h2>
-        <div class="log-board">
-          <div class="log-week">
-            <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
-          </div>
-          <div class="log-grid">${cells.join("")}</div>
+      <div class="log-main">
+        <div class="log-tabs" role="tablist" aria-label="데이터 로그 보기">
+          <button type="button" class="log-tab${logTab === "calendar" ? " is-active" : ""}" role="tab" aria-selected="${logTab === "calendar"}" data-tab="calendar">[ 달력 캘린더 ]</button>
+          <button type="button" class="log-tab${logTab === "graph" ? " is-active" : ""}" role="tab" aria-selected="${logTab === "graph"}" data-tab="graph">[ 그래프 분석 ]</button>
+        </div>
+        <div class="log-pane">
+          ${logTab === "graph"
+            ? renderTrend(logs, year, month)
+            : `<div class="log-calendar">
+                <h2>${year}년 ${month + 1}월</h2>
+                <div class="log-board">
+                  <div class="log-week">
+                    <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+                  </div>
+                  <div class="log-grid">${cells.join("")}</div>
+                </div>
+              </div>`}
         </div>
       </div>
       <aside class="log-receipt">
@@ -2698,7 +2940,15 @@ function renderLog() {
   logSheet.querySelectorAll(".month-step").forEach((button) => {
     button.addEventListener("click", () => shiftLogMonth(Number(button.dataset.step)));
   });
-  logSheet.querySelectorAll(".log-day[data-date]").forEach((button) => {
+  logSheet.querySelectorAll(".log-tab").forEach((button) => {
+    button.addEventListener("click", () => {
+      const next = button.dataset.tab === "graph" ? "graph" : "calendar";
+      if (next === logTab) return;
+      logTab = next;
+      renderLog();
+    });
+  });
+  logSheet.querySelectorAll(".log-day[data-date], .trend-mark[data-date]").forEach((button) => {
     button.addEventListener("click", () => {
       logCursor = button.dataset.date;
       renderLog();

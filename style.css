@@ -717,8 +717,8 @@ button {
 
 .card-open {
   display: none;
-  grid-template-columns: minmax(17rem, 1.2fr) minmax(9.6rem, 1fr);
-  gap: 0.8vw;
+  flex-direction: column;
+  align-items: center;
   text-align: left;
 }
 
@@ -729,7 +729,24 @@ button {
 
 .villain-card:hover .card-open,
 .villain-card:focus-visible .card-open {
+  display: flex;
+}
+
+.card-open-inner {
   display: grid;
+  grid-template-columns: auto minmax(0, 28rem);
+  align-items: start;
+  justify-content: center;
+  column-gap: clamp(2rem, 4vw, 4rem);
+  row-gap: 0.35rem;
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0.85rem 2rem 0.6rem;
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  min-height: 0;
+  container-type: size;
 }
 
 .card-visual,
@@ -742,21 +759,50 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 0.45vh;
-  height: 100%;
+  height: auto;
+  max-height: 100%;
   min-height: 0;
+}
+
+.card-open .card-visual {
+  grid-column: 1;
+  grid-row: 2;
+  flex: 0 0 auto;
+  width: auto;
+  overflow: visible;
+}
+
+.card-open .card-figure {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  max-height: 100%;
+}
+
+.card-open .card-action {
+  position: relative;
+  inset: auto;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 15rem;
+  max-height: 12.5rem;
 }
 
 .card-label {
   display: flex;
   align-items: center;
-  align-self: flex-start;
+  grid-column: 1;
+  grid-row: 1;
+  flex: 0 0 auto;
   flex-wrap: nowrap;
-  gap: 0.57rem 0.75rem;
-  width: 100%;
+  gap: 0.5rem 0.65rem;
+  width: auto;
   max-width: 100%;
   margin: 0;
-  padding: 1rem 0.4rem 0.95rem 0.9rem;
+  padding: 0.1rem 0 0.15rem;
   box-sizing: border-box;
 }
 
@@ -780,7 +826,7 @@ button {
   max-width: calc(100% - 3.4rem);
   box-sizing: border-box;
   padding: calc(0.32em + 0.11rem) calc(0.72em - 0.07rem) calc(0.32em - 0.11rem) calc(0.72em + 0.07rem);
-  font-size: 1.4rem;
+  font-size: 1.22rem;
   white-space: nowrap;
   word-break: keep-all;
   text-align: center;
@@ -790,35 +836,43 @@ button {
 .card-char {
   flex: none;
   font-family: "Mona S10", "Noto Sans KR", sans-serif;
-  font-size: 1.21rem;
+  font-size: 1.05rem;
   font-weight: 400;
   line-height: 1;
   white-space: nowrap;
-  transform: translateY(0.21rem);
+  transform: translateY(0.14rem);
 }
 
 .card-copy {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  height: 100%;
+  justify-content: flex-start;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  flex: 1 1 auto;
+  width: auto;
+  max-width: none;
+  height: auto;
+  max-height: 100%;
   overflow: auto;
-  padding: 0.7rem 0.3rem 0.7rem 0;
+  padding: 0.15rem 0 0.4rem;
+  font-size: clamp(0.86rem, min(2.7cqi, 6.15cqb), 1.2rem);
 }
 
 .card-desc,
 .card-example {
   margin: 0;
-  font-size: 0.86rem;
+  font-size: 1em;
   line-height: 1.55;
   word-break: keep-all;
   line-break: strict;
 }
 
 .card-kicker {
-  margin: 1.15rem 0 0.3rem;
+  margin: 1.34em 0 0.35em;
   font-family: "Mona S10", "Noto Sans KR", sans-serif;
-  font-size: 0.86rem;
+  font-size: 1em;
   font-weight: 400;
 }
 
@@ -833,7 +887,7 @@ button {
   border-radius: 999px;
   background: #fff;
   padding: 0.15em 0.5em;
-  font-size: 0.79rem;
+  font-size: 0.92em;
   line-height: 1.4;
   white-space: nowrap;
 }
@@ -2053,6 +2107,258 @@ button {
   align-items: stretch;
   gap: 1.2rem;
   margin-top: 0.75rem;
+}
+
+.log-main {
+  min-width: 0;
+}
+
+.log-tabs {
+  display: flex;
+  margin-bottom: 1.2rem;
+  border: 1.5px solid #1A1A1A;
+  border-radius: 0.4rem;
+  overflow: hidden;
+  font-family: inherit;
+  font-weight: bold;
+}
+
+.log-tab {
+  flex: 1;
+  padding: 0.55rem 0.4rem;
+  border: 0;
+  border-right: 1.5px solid #1A1A1A;
+  background: #fff;
+  color: #1A1A1A;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: bold;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.log-tab:last-child {
+  border-right: 0;
+}
+
+.log-tab.is-active {
+  background: #1A1A1A;
+  color: #fff;
+}
+
+.log-pane {
+  animation: logFadeIn 0.2s ease-in-out;
+  word-break: keep-all;
+}
+
+@keyframes logFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.trend-title,
+.distort-title {
+  margin: 0 0 0.75rem;
+  font-family: "Mona S10", "Noto Sans KR", sans-serif;
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.trend-board {
+  background: #F4F2EE;
+  background-image: radial-gradient(#D5D2C9 1px, transparent 1px);
+  background-size: 1rem 1rem;
+  border: 1.5px solid #1A1A1A;
+  border-radius: 0.5rem;
+  padding: 1.2rem;
+}
+
+.trend-plot {
+  position: relative;
+}
+
+.trend-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 720 / 380;
+}
+
+.trend-guide,
+.trend-today-line,
+.trend-axis,
+.trend-line {
+  vector-effect: non-scaling-stroke;
+}
+
+.trend-guide,
+.trend-today-line {
+  stroke: #1A1A1A;
+  stroke-width: 1px;
+  stroke-dasharray: 3 4;
+}
+
+.trend-guide {
+  stroke: #B7B3AA;
+}
+
+.trend-axis {
+  stroke: #1A1A1A;
+  stroke-width: 1.25px;
+}
+
+.trend-line {
+  fill: none;
+  stroke: #1A1A1A;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trend-svg text {
+  fill: #1A1A1A;
+  font-family: "Mona S10", "Noto Sans KR", sans-serif;
+  font-size: 0.72rem;
+}
+
+.trend-xlabel.is-today {
+  font-weight: 700;
+}
+
+.trend-mark {
+  position: absolute;
+  width: 0.78rem;
+  height: 0.78rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.trend-dot {
+  display: block;
+  box-sizing: border-box;
+  width: 0.78rem;
+  height: 0.78rem;
+  border: 2px solid #1A1A1A;
+  border-radius: 50%;
+  background: #F4F2EE;
+}
+
+.trend-mark.is-selected .trend-dot {
+  background: #1A1A1A;
+}
+
+.trend-seal {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.12rem);
+  width: 2.15rem;
+  height: 2.15rem;
+  transform: translateX(-50%);
+}
+
+.trend-stamp {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: grayscale(1);
+}
+
+.trend-badge {
+  position: absolute;
+  right: -0.7rem;
+  bottom: -0.15rem;
+  min-width: 1.35rem;
+  padding: 0.08rem 0.22rem;
+  border-radius: 999px;
+  background: #2faf4a;
+  color: #fff;
+  font-family: "Mona S10", "Noto Sans KR", sans-serif;
+  font-size: 0.62rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.trend-tip {
+  position: absolute;
+  z-index: 2;
+  margin: 0;
+  padding: 0.22rem 0.48rem;
+  border: 1.5px solid #1A1A1A;
+  border-radius: 0.25rem;
+  background: #fff;
+  color: #1A1A1A;
+  font-family: "Mona S10", "Noto Sans KR", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  transform: translate(calc(-100% - 2.6rem), -50%);
+  pointer-events: none;
+}
+
+.trend-tip.is-raised {
+  transform: translate(calc(-100% - 0.55rem), 0);
+}
+
+.trend-tip.is-start {
+  transform: translate(1.1rem, -50%);
+}
+
+.trend-empty {
+  margin: 1rem 0;
+  color: #666;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.distort-box {
+  border: 1.5px solid #1A1A1A;
+  border-radius: 0.5rem;
+  padding: 1.2rem;
+  margin-top: 1rem;
+  background: #FAF8F5;
+  word-break: keep-all;
+}
+
+.distort-row {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, 11.5rem) 1.7rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+
+.distort-name,
+.distort-count,
+.distort-summary {
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+.distort-icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  object-fit: contain;
+  filter: grayscale(1);
+}
+
+.distort-bar {
+  display: block;
+  height: 1.2rem;
+  border-radius: 0.2rem;
+  background: repeating-linear-gradient(45deg, #333, #333 2px, transparent 2px, transparent 6px);
+}
+
+.distort-summary {
+  margin: 0.95rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #1A1A1A;
+  font-weight: 700;
 }
 
 .log-calendar h2 {
