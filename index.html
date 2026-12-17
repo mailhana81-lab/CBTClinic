@@ -10,6 +10,29 @@
     <link rel="stylesheet" href="./style.css">
   </head>
   <body>
+    <div class="intro-backdrop" id="intro-backdrop" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+      <div class="intro-box">
+        <button type="button" class="intro-close" id="intro-close" aria-label="안내 닫기">
+          <svg class="intro-x" viewBox="0 0 5 5" aria-hidden="true">
+            <path fill="#111" d="M0 0h1v1H0zm4 0h1v1H4zM1 1h1v1H1zm2 0h1v1H3zM2 2h1v1H2zM1 3h1v1H1zm2 0h1v1H3zM0 4h1v1H0zm4 0h1v1H4z"/>
+          </svg>
+        </button>
+        <div class="intro-top">
+          <h2 class="intro-title" id="intro-title">본 사이트는 사용자의 인지 왜곡을 찾아냅니다!</h2>
+          <p>개인의 사고 패턴을 분석하고 이해하도록 돕습니다.</p>
+          <p>균형 잡힌 사고와 행동을 위한 대안을 제시하기 위해 제작되었습니다.</p>
+        </div>
+        <div class="intro-divider">
+          <span class="intro-badge">How to Use</span>
+        </div>
+        <div class="intro-steps">
+          <p>1. 필드에 최근에 한 부정적인 생각을 기록합니다.</p>
+          <p>2. 스스로 어떤 인지 왜곡이 있었는지 진단합니다.</p>
+          <p>3. 인지 왜곡과 관련된 뇌과학적 지식을 얻습니다. 진단서 형태로 발행됩니다.</p>
+          <p>4. [기록] 탭에서 인지 왜곡 사고 패턴을 확인할 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
     <main class="screen" id="entry-screen">
       <h1 class="title">CBT - Monitoring</h1>
 
@@ -101,6 +124,7 @@
     <main class="screen" id="log-screen" hidden>
       <header class="select-head">
         <button type="button" class="back-edit" id="back-to-report">← 진단서로 돌아가기</button>
+        <button type="button" class="fight add-thought" id="add-thought">생각 추가로 더 기록하기 →</button>
       </header>
       <div class="log-sheet" id="log-sheet"></div>
     </main>

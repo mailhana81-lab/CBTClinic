@@ -691,6 +691,29 @@ thought.addEventListener("input", () => {
 });
 
 const entryScreen = document.querySelector("#entry-screen");
+const introBackdrop = document.querySelector("#intro-backdrop");
+let hasShownIntro = false;
+
+function showIntroOnce() {
+  if (hasShownIntro || !introBackdrop) return;
+  hasShownIntro = true;
+  introBackdrop.hidden = false;
+}
+
+function hideIntro() {
+  if (!introBackdrop) return;
+  introBackdrop.hidden = true;
+}
+
+introBackdrop?.addEventListener("click", (event) => {
+  if (event.target === introBackdrop) hideIntro();
+});
+document.querySelector("#intro-close")?.addEventListener("click", hideIntro);
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !introBackdrop || introBackdrop.hidden) return;
+  hideIntro();
+});
+showIntroOnce();
 const selectScreen = document.querySelector("#select-screen");
 const sentences = document.querySelector("#sentences");
 const sentenceStage = document.querySelector("#sentence-stage");
@@ -2037,10 +2060,10 @@ function reframeFor(villain) {
 }
 
 function reportEntries() {
-  return analysisItems.flatMap((item) => {
-    const villain = villainsData.find((entry) => entry.id === item.villainIds?.[0]);
+  return analysisItems.flatMap((item) => (item.villainIds || []).flatMap((id) => {
+    const villain = villainsData.find((entry) => entry.id === id);
     return villain ? [{ sentence: item.text, villain }] : [];
-  });
+  }));
 }
 
 function dominantRegion(entries) {
@@ -2062,6 +2085,7 @@ function dominantRegion(entries) {
 let sheetSettled = false;
 const sealedRecords = [];
 const LOG_KEY = "cbt_data_logs";
+const SAMPLE_RESET_KEY = "cbt_logs_sample_reset";
 const logScreen = document.querySelector("#log-screen");
 const logSheet = document.querySelector("#log-sheet");
 let logView = { year: 2026, month: 11 };
@@ -2125,14 +2149,92 @@ function renderReport(entries) {
     </div>
     <p class="distort-guide">카드를 선택해 왜곡된 문장을 객관적인 시선으로 덮어쓰세요.</p>
     <div class="distort-grid"></div>
+    <section class="rx-guide" aria-label="처방 액션 가이드"></section>
     <p class="report-note">NOTE: 머릿속에 떠오른 생각은 사실이 아니라 뇌가 보낸 일시적 신호입니다.</p>
     <p class="report-ending" aria-live="polite"></p>
     <p class="archive-note" hidden>ARCHIVING TO DATA LOG...</p>
   `;
   const grid = reportDoc.querySelector(".distort-grid");
   entries.forEach((entry) => grid.append(createDistortCard(entry, entries.length)));
+  renderRxGuide(entries);
   syncDistortLayout();
   refreshProgress(entries.length);
+}
+
+function prescriptionGroups(entries) {
+  const groups = [];
+  const byId = new Map();
+  entries.forEach((entry) => {
+    const id = entry.villain.id;
+    const found = byId.get(id);
+    if (found) {
+      found.count += 1;
+      return;
+    }
+    const group = { villain: entry.villain, count: 1 };
+    byId.set(id, group);
+    groups.push(group);
+  });
+  return groups;
+}
+
+function renderRxGuide(entries) {
+  const section = reportDoc.querySelector(".rx-guide");
+  if (!section) return;
+  const title = document.createElement("h2");
+  title.className = "rx-title";
+  title.textContent = "처방 액션 가이드 (ACTION Rx)";
+  const lead = document.createElement("p");
+  lead.className = "rx-lead";
+  lead.textContent = "문장을 고친 뒤, 아래 1분 처방으로 뇌 회로를 한 번 더 리셋하세요.";
+  const list = document.createElement("div");
+  list.className = "rx-list";
+  prescriptionGroups(entries).forEach((group) => {
+    const rx = group.villain.rxAction;
+    if (!rx) return;
+    list.append(createRxBox(group, rx));
+  });
+  section.append(title, lead, list);
+}
+
+function createRxBox(group, rx) {
+  const box = document.createElement("article");
+  box.className = "rx-box";
+  const top = document.createElement("div");
+  top.className = "rx-top";
+  const main = document.createElement("div");
+  main.className = "rx-main";
+  const who = document.createElement("span");
+  who.className = "rx-who";
+  who.textContent = group.villain.name;
+  main.append(who);
+  if (group.count > 1) {
+    const count = document.createElement("span");
+    count.className = "rx-count";
+    count.textContent = `×${group.count}`;
+    main.append(count);
+  }
+  const action = document.createElement("h3");
+  action.className = "rx-action";
+  action.textContent = rx.title;
+  main.append(action);
+  const tags = document.createElement("div");
+  tags.className = "rx-tags";
+  [rx.brainTag, rx.duration].forEach((label) => {
+    const tag = document.createElement("span");
+    tag.className = "rx-tag";
+    tag.textContent = label;
+    tags.append(tag);
+  });
+  top.append(main, tags);
+  const instruction = document.createElement("p");
+  instruction.className = "rx-instruction";
+  instruction.textContent = rx.instruction;
+  const mechanism = document.createElement("p");
+  mechanism.className = "rx-mechanism";
+  mechanism.textContent = `↳ 기전: ${rx.mechanism}`;
+  box.append(top, instruction, mechanism);
+  return box;
 }
 
 function syncDistortLayout() {
@@ -2421,14 +2523,79 @@ function escapeLog(value) {
     .replaceAll('"', "&quot;");
 }
 
+const LEGACY_LOG_NAMES = {
+  RULU: { from: "당위 진술", to: "당위적 사고" },
+  NYAM: { from: "감정적 추론", to: "긍정 격하" },
+};
+
+const LEGACY_NYAM_COPY = {
+  sentence: "이유 없이 마음이 불안한 걸 보니 오늘 분명 안 좋은 일이 생길 것 같아.",
+  rewrite: "불안한 기분이 드는 것과 실제 나쁜 일이 일어나는 것은 별개다.",
+  nextSentence: "발표를 잘했다는 말을 들었지만, 내가 잘해서가 아니라 운이 좋았을 뿐이야.",
+  nextRewrite: "운이 따른 부분도 있지만, 내가 준비해서 만든 결과이기도 하다.",
+};
+
+function normalizeStoredLogItem(item) {
+  if (!item || typeof item !== "object") return item;
+  const rule = LEGACY_LOG_NAMES[item.id];
+  const nameOff = rule && (item.name === rule.from || item.type === rule.from);
+  const copyOff = item.id === "NYAM"
+    && item.sentence === LEGACY_NYAM_COPY.sentence
+    && item.rewrite === LEGACY_NYAM_COPY.rewrite;
+  if (!nameOff && !copyOff) return item;
+  const next = { ...item };
+  if (rule && item.name === rule.from) next.name = rule.to;
+  if (rule && item.type === rule.from) next.type = rule.to;
+  if (copyOff) {
+    next.sentence = LEGACY_NYAM_COPY.nextSentence;
+    next.rewrite = LEGACY_NYAM_COPY.nextRewrite;
+  }
+  return next;
+}
+
+function normalizeStoredLogs(logs) {
+  let changed = false;
+  const next = {};
+  Object.entries(logs).forEach(([key, day]) => {
+    if (!day || typeof day !== "object" || !Array.isArray(day.items)) {
+      next[key] = day;
+      return;
+    }
+    let dayChanged = false;
+    const items = day.items.map((item) => {
+      const fixed = normalizeStoredLogItem(item);
+      if (fixed !== item) dayChanged = true;
+      return fixed;
+    });
+    if (dayChanged) {
+      changed = true;
+      next[key] = { ...day, items };
+    } else {
+      next[key] = day;
+    }
+  });
+  return { logs: changed ? next : logs, changed };
+}
+
 function readLogs() {
   try {
+    if (localStorage.getItem(SAMPLE_RESET_KEY) !== "1") {
+      const seeded = seedLogs();
+      writeLogs(seeded);
+      localStorage.setItem(SAMPLE_RESET_KEY, "1");
+      return seeded;
+    }
     const parsed = JSON.parse(localStorage.getItem(LOG_KEY) || "");
-    return parsed && typeof parsed === "object" ? parsed : {};
+    if (!parsed || typeof parsed !== "object") return {};
+    const { logs, changed } = normalizeStoredLogs(parsed);
+    if (changed) writeLogs(logs);
+    return logs;
   } catch {
     return {};
   }
 }
+
+readLogs();
 
 function writeLogs(logs) {
   localStorage.setItem(LOG_KEY, JSON.stringify(logs));
@@ -2540,7 +2707,7 @@ function seedLogs() {
       items: [
         {
           id: "RULU",
-          name: "당위 진술",
+          name: "당위적 사고",
           charName: "룰루",
           sentence: "나는 모든 사람에게 늘 친절하고 완벽한 동료여야만 해.",
           rewrite: "모든 순간 완벽할 순 없으니 내가 할 수 있는 선에서 성실하면 충분하다.",
@@ -2553,10 +2720,10 @@ function seedLogs() {
       items: [
         {
           id: "NYAM",
-          name: "감정적 추론",
+          name: "긍정 격하",
           charName: "냠",
-          sentence: "이유 없이 마음이 불안한 걸 보니 오늘 분명 안 좋은 일이 생길 것 같아.",
-          rewrite: "불안한 기분이 드는 것과 실제 나쁜 일이 일어나는 것은 별개다.",
+          sentence: "발표를 잘했다는 말을 들었지만, 내가 잘해서가 아니라 운이 좋았을 뿐이야.",
+          rewrite: "운이 따른 부분도 있지만, 내가 준비해서 만든 결과이기도 하다.",
         },
       ],
     },
@@ -3025,4 +3192,40 @@ document.querySelector("#back-to-report").addEventListener("click", () => {
   paperAnchor.style.transform = "";
   paperAnchor.style.opacity = "";
   reportScreen.scrollTop = 0;
+});
+
+function resetSessionForNewThought() {
+  window.getSelection()?.removeAllRanges();
+  selections.length = 0;
+  liveRange = null;
+  activeSelectionId = null;
+  boxPressId = null;
+  dragSentence = null;
+  lineLocked = false;
+  sentences.replaceChildren();
+  marks.replaceChildren();
+  selectScreen.classList.remove("is-lifted", "is-compact", "is-panel");
+  syncPanel();
+  analysisItems = [];
+  window.cancelAnimationFrame(analysisFrame);
+  focusTween = null;
+  analyzeNotes.replaceChildren();
+  analyzeLines.replaceChildren();
+  openNoteIndex = -1;
+  activeVillainId = null;
+  principleHud.hidden = true;
+  resetReportStage();
+  reportScreen.scrollTop = 0;
+  showThoughtExample();
+}
+
+document.querySelector("#add-thought").addEventListener("click", () => {
+  resetSessionForNewThought();
+  logScreen.scrollTop = 0;
+  logScreen.hidden = true;
+  selectScreen.hidden = true;
+  analyzeScreen.hidden = true;
+  reportScreen.hidden = true;
+  entryScreen.hidden = false;
+  window.requestAnimationFrame(() => resize());
 });

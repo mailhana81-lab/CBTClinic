@@ -1,4 +1,5 @@
 const VILLAIN_RECORDS = [
+  // 1. 흑백논리
   {
     id: "BINO",
     name: "흑백논리",
@@ -15,7 +16,15 @@ const VILLAIN_RECORDS = [
     brainCode: "dlPFC",
     neuroPrinciple: "인지적 유연성과 중간 스펙트럼 판단을 담당합니다. 스트레스 시 이 영역의 기능이 저하되면 회색지대를 처리하지 못하고 0 아니면 100으로 극단화합니다.",
     brainOffset: { x: -0.55, y: 0.45, z: 0.55 },
+    rxAction: {
+      title: "0~100% 눈금 긋기",
+      brainTag: "dlPFC",
+      duration: "~1분",
+      instruction: "현재 상황을 0과 100 사이 숫자로 매기고, '중간 지대(40~60%)'에 해당하는 사실 2가지를 적어보세요.",
+      mechanism: "배외측 전전두엽(dlPFC)의 연속적 평가 기능을 깨워 양극단 분류 회로를 완화합니다.",
+    },
   },
+  // 3. 파국화
   {
     id: "BOOM",
     name: "파국화",
@@ -32,7 +41,15 @@ const VILLAIN_RECORDS = [
     brainCode: "Amygdala",
     neuroPrinciple: "뇌의 위협 경보 장치입니다. 작은 부정적 신호에도 편도체가 과활성화되면 생존 위협으로 오인해 최악의 결말을 증폭시킵니다.",
     brainOffset: { x: -0.32, y: -0.25, z: 0.15 },
+    rxAction: {
+      title: "생리적 한숨 3회 + 현실 1줄",
+      brainTag: "편도체",
+      duration: "~1분",
+      instruction: "코로 짧게 두 번 들이마시고 입으로 길게 내쉬기 3회 뒤, '가장 일어날 법한 현실적 결과'를 1줄로 적어보세요.",
+      mechanism: "긴 날숨으로 부교감신경을 활성화해 편도체의 급성 위협 경보와 신체 각성을 먼저 낮춥니다.",
+    },
   },
+  // 2. 과잉일반화
   {
     id: "COPY",
     name: "과잉일반화",
@@ -49,7 +66,15 @@ const VILLAIN_RECORDS = [
     brainCode: "Hippocampus",
     neuroPrinciple: "기억의 맥락을 구분해 저장하는 부위입니다. 해마의 패턴 분리 기능이 떨어지면 단 한 번의 실패 기억을 인생 전체의 규칙으로 복제합니다.",
     brainOffset: { x: 0.35, y: -0.22, z: -0.10 },
+    rxAction: {
+      title: "시간·범위 꼬리표 붙이기",
+      brainTag: "해마 · dlPFC",
+      duration: "~30초",
+      instruction: "\"항상/매번\"을 \"오늘, 이 상황에서, 이번 한 번만\"으로 소리 내어 고쳐 말하고 예외 사례 1개를 떠올려 보세요.",
+      mechanism: "단일 사건에 시공 맥락을 다시 입혀 해마의 과잉 일반화된 기억 연결을 차단합니다.",
+    },
   },
+  // 4. 정신적 여과
   {
     id: "FILTER",
     name: "정신적 여과",
@@ -66,7 +91,15 @@ const VILLAIN_RECORDS = [
     brainCode: "dACC",
     neuroPrinciple: "오류 감지와 주의 집중을 조율합니다. 이 부위가 과민해지면 긍정적 맥락은 걸러내고 오직 결함이나 지적받은 한 가지 자극에만 주의를 고정합니다.",
     brainOffset: { x: 0.08, y: 0.38, z: 0.35 },
+    rxAction: {
+      title: "주변 시야 20초 줌아웃",
+      brainTag: "현저성 네트워크",
+      duration: "~30초",
+      instruction: "화면에서 눈을 떼고 시야 양끝이 다 보이도록 20초 바라본 뒤, 오늘 무난했던 사실 3가지를 스캔하세요.",
+      mechanism: "시야의 공간적 확장은 뇌의 각성 초점을 넓혀 부정 단서에 갇힌 터널 시야를 해제합니다.",
+    },
   },
+  // 6. 예언자적 오류
   {
     id: "FORTUNE",
     name: "예언자적 오류",
@@ -83,7 +116,15 @@ const VILLAIN_RECORDS = [
     brainCode: "Frontopolar Cortex",
     neuroPrinciple: "아직 오지 않은 미래를 시뮬레이션하는 영역입니다. 부정 정서와 결합해 시뮬레이션 회로가 편향되면 실패하는 미래를 확정된 사실처럼 예측합니다.",
     brainOffset: { x: -0.20, y: 0.05, z: 0.88 },
+    rxAction: {
+      title: "5분 최소 행동 실험",
+      brainTag: "전섬엽",
+      duration: "~5분",
+      instruction: "지레 포기하기 전에 5분만 써서 가장 작은 확인 행동 1가지(질문 1줄, 초안 첫 문단 등)를 실행해 보세요.",
+      mechanism: "최악의 예상과 실제 결과 사이의 예측 오차를 경험시켜 불확실성 회피 회로를 갱신합니다.",
+    },
   },
+  // 10. 확대-축소 해석
   {
     id: "MAG",
     name: "확대·축소 해석",
@@ -100,7 +141,15 @@ const VILLAIN_RECORDS = [
     brainCode: "vmPFC",
     neuroPrinciple: "사건의 가치와 비중을 저울질하는 영역입니다. 가치 산정 회로가 편향되면 자신의 실수 비용은 크게 부풀리고 성취 보상은 축소합니다.",
     brainOffset: { x: 0.18, y: -0.25, z: 0.72 },
+    rxAction: {
+      title: "쌍안경 뒤집기 · 크기 재조정",
+      brainTag: "vmPFC · dlPFC",
+      duration: "~1분",
+      instruction: "부풀려진 실수 1가지와 축소된 내 강점 1가지를 똑같은 한 줄 길이로 나란히 적고, \"1년 뒤에도 이 크기일까?\" 확인해 보세요.",
+      mechanism: "실수엔 큰 가중치를, 장점엔 낮은 가중치를 매기는 비대칭적 가치 평가(vmPFC)를 객관적 비율(dlPFC)로 재보정합니다.",
+    },
   },
+  // 9. 긍정 격하
   {
     id: "NYAM",
     name: "긍정 격하",
@@ -117,7 +166,15 @@ const VILLAIN_RECORDS = [
     brainCode: "Nucleus Accumbens",
     neuroPrinciple: "칭찬이나 성취에 반응해 도파민 보상을 처리하는 영역입니다. 보상 회로가 둔감화되면 긍정적 피드백을 받아도 성취감으로 흡수하지 못하고 무효화합니다.",
     brainOffset: { x: -0.16, y: -0.22, z: 0.35 },
+    rxAction: {
+      title: "15초 음미 + 내 지분 1가지 찾기",
+      brainTag: "선조체",
+      duration: "~30초",
+      instruction: "운 같아 보이는 성과에서도 '내가 직접 들인 노력' 1가지를 적어 15초간 시선을 머물러 보세요.",
+      mechanism: "의도적으로 주의를 긍정 단서에 머물게 해 보상 회로의 기억 부호화를 강화합니다.",
+    },
   },
+  // 5. 독심술
   {
     id: "READ",
     name: "독심술",
@@ -134,7 +191,15 @@ const VILLAIN_RECORDS = [
     brainCode: "TPJ",
     neuroPrinciple: "타인의 의도와 마음을 추론하는 '마음 이론(Theory of Mind)' 중추입니다. 불확실한 표정 앞에서 과잉 작동하면 타인의 속마음을 부정적으로 단정 짓습니다.",
     brainOffset: { x: 0.68, y: 0.15, z: -0.35 },
+    rxAction: {
+      title: "나와 무관한 가설 3개 쓰기",
+      brainTag: "mPFC · TPJ",
+      duration: "~1분",
+      instruction: "상대 반응의 이유 중 나와 전혀 상관없는 원인(피로, 개인 사정, 딴생각 등) 3가지를 적어보세요.",
+      mechanism: "단정된 단일 추측 대신 대안 가설을 생성해 사회인지 추론 회로의 과몰입을 분산합니다.",
+    },
   },
+  // 8. 당위적 사고
   {
     id: "RULU",
     name: "당위적 사고",
@@ -151,7 +216,15 @@ const VILLAIN_RECORDS = [
     brainCode: "OFC",
     neuroPrinciple: "사회적 규칙, 기준, 행동 억제를 관장합니다. 이 회로가 경직되면 '반드시 ~해야 한다'는 내면의 규칙을 절대화하고 어긋날 때 강한 자책을 유발합니다.",
     brainOffset: { x: 0.32, y: -0.32, z: 0.68 },
+    rxAction: {
+      title: "어깨 이완 + 동사 교체",
+      brainTag: "ACC",
+      duration: "~30초",
+      instruction: "어깨를 5초간 귀까지 힘껏 올렸다가 툭 떨어뜨린 뒤, \"~해야 한다\"를 \"~하면 좋겠다\"로 바꿔 말해보세요.",
+      mechanism: "근육 긴장을 풀고 경직된 규칙 언어를 선호 언어로 바꿔 전대상피질(ACC)의 오류 경보를 완화합니다.",
+    },
   },
+  // 7. 감정적 추론
   {
     id: "TINT",
     name: "감정적 추론",
@@ -168,6 +241,13 @@ const VILLAIN_RECORDS = [
     brainCode: "Anterior Insula",
     neuroPrinciple: "심장 박동이나 위축감 같은 신체 내부 감각과 정서를 인지합니다. 신호가 과도해지면 '불안하게 느껴진다'는 감각을 곧 객관적 사실로 착각합니다.",
     brainOffset: { x: -0.48, y: -0.02, z: 0.28 },
+    rxAction: {
+      title: "정서 명명 + 찬물 한 모금",
+      brainTag: "섬엽 · 편도체",
+      duration: "~30초",
+      instruction: "\"지금 내 몸에서 '불안'이라는 감각이 올라온다\"처럼 감정에 이름만 붙이고 시원한 물 한 모금을 마셔보세요.",
+      mechanism: "내부감각을 언어로 객체화하면 전전두엽 조절이 작동하며 편도체 흥분이 빠르게 가라앉습니다.",
+    },
   },
 ];
 
